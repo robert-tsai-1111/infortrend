@@ -1,0 +1,4483 @@
+Event ID	2213003C
+Severity	Error
+Category-Module	FW - LV/POOL
+Prefix Parameter	NAME:# ID:#
+Message	The pool has been foreced offline because error detected.
+1st Line Message	
+Old Message	%s( DC ID:%08lx%08lx ) force offline
+Cause	Logical volume or pool forced offline because of system metadata updating errors.
+Action	1. Check any logical drive event and correct it.
+2. Check network connection connectivity.
+3. Metadata write failed due to logical drive/pool element failure. Check previous event logs for cause.
+Event ID	0212003D
+Severity	Information
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Initial copy started
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	0212003E
+Severity	Error
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Failed to start the Initial copy.
+1st Line Message	
+Old Message	%s( VP ID:%08lx%08lx ) initial copy has started failed
+
+Cause	Initial copy from source to target Partition/VV for replication pair synchronization encountered errors. 
+1. Network unstable
+2. Logical drive error
+Action	1. Check and diagnose network status and bandwidth utilization for remote replication.
+2. Check status of logical volume or pool for source and target volume. If errors occurred, there will be correponding logical drive event and related action. Follow troubleshooting guide to fix logical drive event.
+3. Recreate remote pair.
+Event ID	0212003F
+Severity	Information
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Initial copy has completed.
+1st Line Message	
+Old Message	%s( VP ID:%08lx%09lx ) initial copy complete size %d%s transfer rate %d%s
+Cause	
+Action	
+Event ID	02120040
+Severity	Information
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Initial copy has continued
+1st Line Message	
+Old Message	%s( VP ID:%08lx%10lx ) initial copy has continued
+Cause	
+Action	
+Event ID	12120041
+Severity	Warning 
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Initial copy has been stopped
+1st Line Message	
+Old Message	%s( VP ID:%08lx%11lx ) initial copy has stopped, event ID: %d
+Cause	Initial copy from source to target volume for replication pair synchronization stopped due to: 
+1. Target Partition/VV or its LV/Pool ran out of space.
+2. Connection between source and target units is unstable.
+Action	1. Expand storage or remove unused  Partition/VV or snapshot images to free capacity.
+2. Check and diagnose network status and bandwidth utilization for remote replication.
+3. If issue was not fixed, select System -> Export System Information in SANWatch or Embedded RAIDWatch. Contact technical support with System information for issue escalation.
+Event ID	02120042
+Severity	Information
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Initial copy has been resumed.
+1st Line Message	
+Old Message	%s( VP ID:%08lx%12lx ) initial copy has resumed success
+Cause	
+Action	
+Event ID	22120043
+Severity	Error
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Failed to resume the initial copy
+1st Line Message	
+Old Message	%s( VP ID:%08lx%12lx ) initial copy has resumed failed
+Cause	Failed to resume a initial copy operation for replication pair synchronization due to following errors:
+1. Network unstable
+2. Logical Drive error
+Action	1. Check and diagnose network status and bandwidth utilization for remote replication.
+2. Check status of logical volume or pool for source and target volume. If errors occurred, there will be correponding logical drive event and related action. Follow troubleshooting guide to fix logical drive event.
+3. Resume inital copy of remote pair.
+Event ID	02120044
+Severity	Information
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Pair recovered
+1st Line Message	
+Old Message	%s( VP ID:%08lx%13lx ) has recovered
+Cause	1. Pair recovered because the network connection was recovered.
+2. Reboot the controller of the source volume and the pair will be recovered automatically.
+Action	
+Event ID	12120045
+Severity	Warning
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Pair broken
+1st Line Message	
+Old Message	%s( VP ID:%08lx%14lx ) has broken, event ID: %d
+Cause	Remote replication was broken due to network issues.
+Action	1. Check and diagnose network status and bandwidth utilization for remote replication. Remote replication would be recovered automatically after network issue is fixed.
+2. If issue was not fixed, select System -> Export System Information in SANWatch or Embedded RAIDWatch. Contact technical support with System information for issue escalation.
+Event ID	02120046
+Severity	Information
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Pair synchronization has started.
+1st Line Message	
+Old Message	%s( VP ID:%08lx%08lx ) pair synchronies has started success
+Cause	
+Action	
+Event ID	22120047
+Severity	Error
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Failed to start the pair synchronization.
+1st Line Message	
+Old Message	%s( VP ID:%08lx%08lx ) pair synchronies has started failed
+Cause	Failed to start pair synchronization due to following errors:
+1. Network unstable
+2. Logical Drive error
+Action	1. Check and diagnose network status and bandwidth utilization for remote replication.
+2. Check status of logical volume or pool for source and target volume. If errors occurred, there will be correponding logical drive event and related action. Follow troubleshooting guide to fix logical drive event.
+3. Resume pair synchronization.
+Event ID	02120048
+Severity	Error
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Pair synchronization completed.
+1st Line Message	
+Old Message	%s( VP ID:%08lx%09lx ) pair synchronies complete size %d%s transfer rate %d%s
+Cause	
+Action	
+Event ID	02120049
+Severity	Error
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Pair synchronization has continued.
+1st Line Message	
+Old Message	%s( VP ID:%08lx%10lx ) pair synchronies has continued
+Cause	
+Action	
+Event ID	1212004A
+Severity	Error
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Pair synchronization has been stopped.
+1st Line Message	
+Old Message	%s( VP ID:%08lx%11lx ) pair synchronies has stopped, event ID: %d
+Cause	Replication pair synchronization stopped as a result of:
+1. Target Partition/VV or its LV/Pool ran out of space.
+2. Connection between source and target units is unstable.
+Action	1. Expand storage or remove unused volumes or snapshot images to free capacity for future use.
+2. Check and diagnose network status and bandwidth utilization for remote replication.
+3. If issue was not fixed, select System -> Export System Information in SANWatch or Embedded RAIDWatch. Contact technical support with System information for issue escalation.
+Event ID	0212004B
+Severity	Information
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Pair synchronization has been resumed.
+1st Line Message	
+Old Message	%s( VP ID:%08lx%12lx ) pair synchronies has resumed success
+Cause	
+Action	
+Event ID	2212004C
+Severity	Error
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Failed to resume the pair synchronization.
+1st Line Message	
+Old Message	%s( VP ID:%08lx%12lx ) pair synchronies has resumed failed
+Cause	Failed to resume paused pair synchronization due to following errors:
+1. Network unstable
+2. Logical Drive error
+Action	1. Check and diagnose network status and bandwidth utilization for remote replication.
+2. Check status of logical volume or pool for source and target volume. If errors occurred, there will be correponding logical drive event and related action. Follow troubleshooting guide to fix logical drive event.
+3. Resume pair synchronization of remote pair.
+Event ID	1212004D
+Severity	Warning
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Target volume full
+1st Line Message	
+Old Message	%s( VP ID:%08lx%12lx ) target volume full
+Cause	The target volume for replication pair is full and failed to allocate more space.
+Action	Expand storage or remove unused volumes or snapshot images to free capacity for future use.
+Event ID	0212004E
+Severity	Information
+Category-Module	FW - PAIR
+Prefix Parameter	
+Message	Pair synchronization is in progress.
+1st Line Message	
+Old Message	(%d.%d%s, %dms, %d.%d%%)(%d.%d%s, %dms, %d.%d%%)(%d.%d%s, %dms, %d.%d%%)(%d.%d%s, %dms, %d.%d%%)
+Cause	Event used to describe data transfer rate, latency, and packet loss information for data replication during pair synchronization of specific period.
+Action	Expand storage or remove unused volumes or snapshot images to free capacity for future use.
+Event ID	0212004F
+Severity	Information
+Category-Module	FW - VV/PARTITION
+Prefix Parameter	NAME:# ID:#
+Message	Tier migration has been started.
+1st Line Message	
+Old Message	%s( SI ID:%08lx%08lx ) Tier Migration Start
+Cause	
+Action	
+Event ID	02120050
+Severity	Information
+Category-Module	FW - VV/PARTITION
+Prefix Parameter	NAME:# ID:#
+Message	Tier migration has completed
+1st Line Message	
+Old Message	%s( SI ID:%08lx%08lx ) Tier Migration Complete
+Cause	
+Action	
+Event ID	02120051
+Severity	Information
+Category-Module	FW - VV/PARTITION
+Prefix Parameter	NAME:# ID:#
+Message	Tier migration has been aborted.
+1st Line Message	
+Old Message	%s( SI ID:%08lx%08lx ) Tier Migration Abort
+Cause	
+Action	
+Event ID	02120052
+Severity	Information
+Category-Module	FW - VV/PARTITION
+Prefix Parameter	NAME:# ID:#
+Message	Volume expansion has completed.
+1st Line Message	
+Old Message	%s( SI ID:%08lx%08lx ) Expand Complete
+Cause	
+Action	
+Event ID	22120053
+Severity	Error
+Category-Module	FW - VV/PARTITION
+Prefix Parameter	NAME:# ID:#
+Message	Volume expansion failed
+1st Line Message	
+Old Message	%s( SI ID:%08lx%08lx ) Expand Failed
+Cause	
+Action	
+Event ID	22120054
+Severity	Error
+Category-Module	FW - PAIR
+Prefix Parameter	NAME:# ID:#
+Message	Bad block found in source volume, pair synchronization aborted.
+1st Line Message	
+Old Message	%s( VP ID:%08lx%08lx ) Bad block found in source volume, pair synchronization aborted
+Cause	Replication pair synchronization aborted due to bad block(s) found in the source volume.
+Action	1. Delete the pair and fix the bad block issue in the source volume.
+2. Recreate the pair manually.
+Event ID	220E0055
+Severity	Error
+Category-Module	FW - POOL
+Prefix Parameter	NAME:# ID:#
+Message	Bad block found in deleted ME, migration aborted
+1st Line Message	
+Old Message	%s( DC ID:%08lx%08lx ) Bad block found in deleted ME, migration abortedsynchronization aborted
+Cause	Pool migration aborted due to bad block(s) found in deleted ME.
+Action	1. Fix the bad block issue in the ME.
+2. Restart pool migration.
+Event ID	02120080
+Severity	Information
+Category-Module	FW - SI
+Prefix Parameter	
+Message	The snapshot images has been backed up to cloud.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	120E0080
+Severity	Warning
+Category-Module	FW - POOL
+Prefix Parameter	
+Message	The pool cannot connect to cloud, because the network error.
+1st Line Message	
+Old Message	
+Cause	Network problem
+Action	check network setting
+Event ID	120E0081
+Severity	Warning
+Category-Module	FW - POOL
+Prefix Parameter	
+Message	The pool cannot connect to cloud, because authentication failed.
+1st Line Message	
+Old Message	
+Cause	Authentication Key Incorrect
+Action	check authentication setting
+Event ID	120E0082
+Severity	Warning
+Category-Module	FW - POOL
+Prefix Parameter	
+Message	The pool cannot connect to cloud, because the bucket not exist.
+1st Line Message	
+Old Message	
+Cause	Bucket is removed by unknown reason
+Action	if the bucket is already removed, can not restore anymore
+Event ID	120E0083
+Severity	Warning
+Category-Module	FW - POOL
+Prefix Parameter	
+Message	The pool cannot connect to cloud, because failed create bucket..
+1st Line Message	
+Old Message	
+Cause	Provider not allow to create bucket
+Action	check provider
+Event ID	120E0084
+Severity	Warning
+Category-Module	FW - POOL
+Prefix Parameter	
+Message	The pool cannot connect to cloud. The bucket has been used.
+1st Line Message	
+Old Message	
+Cause	The Bucket is using by another Pool
+Action	one bucket only can be used by one pool at the same time
+Event ID	120E0085
+Severity	Warning
+Category-Module	FW - POOL
+Prefix Parameter	
+Message	TThe pool cannot connect to cloud. Wrong encryption key.
+1st Line Message	
+Old Message	
+Cause	Encrpytion setting incorrect
+Action	check encryption setting
+Event ID	120E0086
+Severity	Warning
+Category-Module	FW - POOL
+Prefix Parameter	
+Message	The pool has failed to upload data to cloud.
+1st Line Message	
+Old Message	
+Cause	Provider not allow to put object
+Action	check provider
+Event ID	120E0087
+Severity	Warning
+Category-Module	FW - POOL
+Prefix Parameter	
+Message	The pool cannot connect to cloud. No channel for iSCSI device.
+1st Line Message	
+Old Message	
+Cause	All channels have been assigned to file service.
+Action	Assign at least one channel to RAID
+Event ID	120E0088
+Severity	Information
+Category-Module	FW - POOL
+Prefix Parameter	
+Message	The pool has been deleted. The cloud storage is not deleted.
+1st Line Message	
+Old Message	
+Cause	Can not connect to provider
+Action	User can delete the bucket from provider later
+Event ID	220E0089
+Severity	Error
+Category-Module	FW - POOL
+Prefix Parameter	
+Message	The data of the pool saved in the bucket is corrupted.
+1st Line Message	
+Old Message	
+Cause	Should not happened
+Action	Should not happened
+Event ID	1214008A
+Severity	Warning
+Category-Module	FW - VV/PARTITION
+Prefix Parameter	NAME:# ID:#
+Message	The system has been unable to satisfy QoS policy for 15 min.
+1st Line Message	
+Old Message	
+Cause	The system has been unable to satisfy the QoS policy for 15 minutes.
+Action	You may want to adjust the policy configurations.
+Event ID	1318008B
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot license expired.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	1318008C
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Failed to take snapshot of pair target volume.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	1318008D
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	The exception of the snapshot schedule prune rule occurred.  
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	1318008E
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Maximum snapshot amount of the volume reached. 
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	1318008F
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Maximum snapshot amount of the volume reached. 
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	13180090
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched, flush agents cannot be connected.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	13180091
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched. Host volume disk can not be locked.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	13180092
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched. Host cache flush failed.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	13180093
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched.  Host volume disk has been locked.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	13180094
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched. Host cache data flush has timed out.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	13180095
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched. Host flush database cache failed.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	13180096
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched. File system does not mount volume.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	13180097
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched. Volume has not been mapped to host.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	13180098
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched. Exception has occurred.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	13180099
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule failed. The volume has not been mapped.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	1318009A
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	The snapshot schedule has failed to unlock the host volume disk.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	1318009B
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	The snapshot schedule has failed to resume the host database.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	1318009C
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule failed. Flush settings have not configured.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	1318009D
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched but failed to backup to cloud.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	1318009E
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched but exception has occurred.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	1318009F
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Snapshot schedule launched, but device can not be connected.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800A0
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	The storage tiering license of the device has expired.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800A1
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Tier migration schedule failed. Previous process is processing.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800A2
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Tier migration schedule failed. Specified volumes are not found.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800A3
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Tier migration schedule rejected. The storage has one tier.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800A4
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Tier migration schedule failed. Exception has occurred.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800A5
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Volume replication schedule launched, but target volume mapped.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800A6
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	The volume mirror license of the device has expired.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800A7
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Volume mirror schedule failed. Exception(s) have occurred.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800A8
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Volume mirror schedule failed. Exception has occurred.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800A9
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Volume mirror schedule launched. Source volume is not mapped.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800AA
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Volume mirror schedule launched. Flush agent(s) not connected.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800AB
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	The volume copy license of the device has expired.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800AC
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Volume copy schedule failed. Exception has occurred.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800AD
+Severity	Warning
+Category-Module	SW-SETTING
+Prefix Parameter	
+Message	The SMTP server has not been configured yet.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	121800AE
+Severity	Warning
+Category-Module	SW-VV/PARTITION
+Prefix Parameter	
+Message	Sync cloud storage stopped, due to insufficient pool space.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	021600AF
+Severity	Warning
+Category-Module	SW-VV/DATASERVICE
+Prefix Parameter	
+Message	Deduplication throughput optimization process has started.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	021600B0
+Severity	Warning
+Category-Module	SW-VV/DATASERVICE
+Prefix Parameter	
+Message	Deduplication throughput optimization process has stopped.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	021600B1
+Severity	Warning
+Category-Module	SW-VV/DATASERVICE
+Prefix Parameter	
+Message	The restoration of cloud-integrated volume has been terminated.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800B2
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	The maximum number of snapshot images has been reached.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	231800B3
+Severity	Error
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	The snapshot image container is abnormal.
+1st Line Message	
+Old Message	
+Cause	Failed to create SI because BAS mount fail
+Action	Call support
+Event ID	031800B4
+Severity	Information
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Service manager has submitted device status report.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800B5
+Severity	Warning
+Category-Module	SW-SCHEDULE
+Prefix Parameter	
+Message	Serivce failed to submit device status report.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	131800B6
+Severity	Warning
+Category-Module	FW-BUCKET
+Prefix Parameter	
+Message	Network error. Bucket entry cannot connect to the cloud.
+1st Line Message	
+Old Message	
+Cause	Network problem
+Action	check network setting
+Event ID	131800B7
+Severity	Warning
+Category-Module	FW-BUCKET
+Prefix Parameter	
+Message	Authentication failed. Bucket entry cannot connect to cloud.
+1st Line Message	
+Old Message	
+Cause	Authentication Key Incorrect
+Action	check authentication setting
+Event ID	131800B8
+Severity	Warning
+Category-Module	FW-BUCKET
+Prefix Parameter	
+Message	Cloud bucket not found. Bucket entry cannot connect to cloud.
+1st Line Message	
+Old Message	
+Cause	Bucket is removed by unknown reason
+Action	if the bucket is already removed, cannot restore anymore
+Event ID	131800BA
+Severity	Warning
+Category-Module	FW-BUCKET
+Prefix Parameter	
+Message	Bucketentry cannot connect to the used cloud bucket.
+1st Line Message	
+Old Message	
+Cause	The Bucket is using by another Pool
+Action	one bucket only can be used by one pool at the same time
+Event ID	131800BB
+Severity	Warning
+Category-Module	FW-BUCKET
+Prefix Parameter	
+Message	Bucket entry cannot connect to cloud with wrong encryption key.
+1st Line Message	
+Old Message	
+Cause	Encrpytion setting incorrect
+Action	check encryption setting
+Event ID	131800BC
+Severity	Warning
+Category-Module	FW-BUCKET
+Prefix Parameter	
+Message	Failed to upload data via the bucket entry.
+1st Line Message	
+Old Message	
+Cause	Provider not allow to put object
+Action	check provider
+Event ID	131800BD
+Severity	Warning
+Category-Module	FW-BUCKET
+Prefix Parameter	
+Message	No available iSCSI channels can be used to connect to cloud.
+1st Line Message	
+Old Message	
+Cause	All channels have been assigned to file service.
+Action	Assign at least one channel to RAID
+Event ID	021A00BE
+Severity	Information
+Category-Module	FW-BUCKET
+Prefix Parameter	
+Message	The bucket entry is deleted. Cloud bucket remains available.
+1st Line Message	
+Old Message	
+Cause	Can not connect to provider
+Action	User can delete the bucket from provider later
+Event ID	221A00BF
+Severity	Error
+Category-Module	FW-BUCKET
+Prefix Parameter	
+Message	The data sent via the bucketentry are corrupted in cloud bucket.
+1st Line Message	
+Old Message	
+Cause	Should not happened
+Action	hould not happened
+Event ID	121A00C0
+Severity	Warning
+Category-Module	FW-BUCKET
+Prefix Parameter	
+Message	The data sent via the bucketentry are corrupted in cloud bucket.
+1st Line Message	
+Old Message	
+Cause	Should not happened
+Action	hould not happened
+Event ID	121A00C1
+Severity	Warning
+Category-Module	FW-BUCKET
+Prefix Parameter	
+Message	Authentication failed. The cloud entry cannot connect to cloud.
+1st Line Message	
+Old Message	
+Cause	Authentication Key Incorrect
+Action	check authentication setting
+Event ID	121400C2
+Severity	Warning
+Category-Module	FW-VV/PARTITION
+Prefix Parameter	
+Message	Sync cloud storage stopped, due to insufficient pool space.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	031B00C3
+Severity	Information
+Category-Module	SW-RESTful
+Prefix Parameter	
+Message	The RESTful API is enabled.
+1st Line Message	
+Old Message	
+Cause	RESTful API enabled
+Action	Do nothing
+Event ID	031B00C4
+Severity	Information
+Category-Module	SW-RESTful
+Prefix Parameter	
+Message	The RESTful API is disabled.
+1st Line Message	
+Old Message	
+Cause	RESTful API enabled
+Action	Do nothing
+Event ID	031B00C5
+Severity	Information
+Category-Module	SW-RESTful
+Prefix Parameter	
+Message	The RESTful API client authenticated and received certificate.
+1st Line Message	
+Old Message	
+Cause	Client has been authenticated.
+Action	Do nothing
+Event ID	031B00C6
+Severity	Information
+Category-Module	SW-RESTful
+Prefix Parameter	
+Message	The RESTful API client failed the authentication.
+1st Line Message	
+Old Message	
+Cause	The RESTful API client failed the authentication.
+Action	Check the username and password; try again later.
+Event ID	031B00C7
+Severity	Information
+Category-Module	SW-RESTful
+Prefix Parameter	
+Message	The RESTful API client has an outdated certificate.
+1st Line Message	
+Old Message	
+Cause	The RESTful API client failed the authentication.
+Action	Try again later.
+Event ID	031B00C8
+Severity	Warning
+Category-Module	SW-PAIR
+Prefix Parameter	
+Message	No available network channel to run remote volume replication.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	21072321
+Severity	Error
+Category-Module	HW-SENSOR
+Prefix Parameter	CPU # low temperature detected.
+Message	
+1st Line Message	Temperature: #(C).
+Old Message	Peripheral Device ALERT: CPU Cold Temperature Detected (%d.0(C)).
+Cause	Controller CPU temperature below threshold.
+Action	1. Check ambient temperature.
+2. Check fan module. If there are errors, check event logs for generated event notices that offer corresponding actions to address the issue.
+Event ID	21072322
+Severity	Error
+Category-Module	HW-SENSOR
+Prefix Parameter	CPU # high temperature detected.
+Message	
+1st Line Message	Temperature: #(C).
+Old Message	Peripheral Device ALERT: CPU Cold Temperature Detected (%d.0(C)).
+Cause	Controller CPU temperature below threshold.
+Action	1. Check ambient temperature.
+2. Check fan module. If there are errors, check event logs for generated event notices that offer corresponding actions to address the issue.
+Event ID	0107A321
+Severity	Information
+Category-Module	HW-SENSOR
+Prefix Parameter	CPU # temperature back to normal.
+Message	
+1st Line Message	Low temperature raised to #(C).
+Old Message	NOTICE: CPU Cold Temperature Back To Normal (%d.0(C)).
+Cause	CPU low temperature back within normal levels.
+Action	
+Event ID	0107A322
+Severity	Information
+Category-Module	HW-SENSOR
+Prefix Parameter	CPU # temperature back to normal.
+Message	
+1st Line Message	High temperature down to #(C).
+Old Message	NOTICE: CPU Hot Temperature Back To Normal(%d.0(C)).
+Cause	CPU low temperature back within normal levels.
+Action	
+Event ID	21072326
+Severity	Error
+Category-Module	HW-SENSOR
+Prefix Parameter	I/O module temperature: #(C).
+Message	I/O module # low temperature detected.
+1st Line Message	I/O module temperature: #(C).
+Old Message	Peripheral Device ALERT: I/O module Cold Temperature Detected (%d.0(C)).
+Cause	Controller I/O module temperature below threshold.
+Action	1. Check ambient temperature.
+2. Check fan module. If there are errors, check event logs for generated event notices that offer corresponding actions to address the issue.
+Event ID	21072327
+Severity	Error
+Category-Module	HW-SENSOR
+Prefix Parameter	I/O module temperature: #(C).
+Message	
+1st Line Message	I/O module # high temperature detected.
+Old Message	Peripheral Device ALERT: I/O module Hot Temperature Detected (%d.0(C)).
+Cause	Controller I/O module temperature over threshold.
+Action	1. Check ambient temperature.
+2. Check fan module. If there are errors, check event logs for generated event notices that offer corresponding actions to address the issue.
+Event ID	0107A314
+Severity	Information
+Category-Module	HW-SENSOR
+Prefix Parameter	I/O module # temperature back to normal.
+Message	
+1st Line Message	Low temperature raised to #(C).
+Old Message	NOTICE: I/O module Cold Temperature Back To Normal (%d.0(C)).
+Cause	I/O module low temperature back within normal levels.
+Action	
+Event ID	0107A315
+Severity	Information
+Category-Module	HW-SENSOR
+Prefix Parameter	I/O module # temperature back to normal.
+Message	
+1st Line Message	High temperature down to #(C).
+Old Message	NOTICE: I/O module Hot Temperature Back To Normal (%d.0(C)).
+Cause	
+Action	
+Event ID	2101080A
+Severity	Error
+Category-Module	HW-CONTROLLER
+Prefix Parameter	Incompatibility between the controllers has been found.
+Message	
+1st Line Message	Incompatibility between the controllers has been found (Inconsistent Host Board 3 HW setting ID. Loc: 0x#, Alt: 0x#).
+Old Message	Inconsistent Host Board 3 HW Settings ID.(Loc:0x%x,Alt:0x%x)
+Cause	
+Action	Contact technical support for changing the controller
+Event ID	2101080B
+Severity	Error
+Category-Module	HW-CONTROLLER
+Prefix Parameter	Incompatibility between the controllers has been found.
+Message	
+1st Line Message	Incompatibility between the controllers has been found (Inconsistent Host Board 4 HW setting ID. Loc: 0x#, Alt: 0x#).
+Old Message	Inconsistent Host Board 4 HW Settings ID.(Loc:0x%x,Alt:0x%x)
+Cause	
+Action	Contact technical support for changing the controller
+Event ID	2101080C
+Severity	Error
+Category-Module	HW-CONTROLLER
+Prefix Parameter	Incompatibility between the controllers has been found.
+Message	
+1st Line Message	Incompatibility between the controllers has been found (Inconsistent Host Board 5 HW setting ID. Loc: 0x#, Alt: 0x#).
+Old Message	Inconsistent Host Board 5 HW Settings ID.(Loc:0x%x,Alt:0x%x)
+Cause	
+Action	Contact technical support for changing the controller
+Event ID	2101080D
+Severity	Error
+Category-Module	HW-CONTROLLER
+Prefix Parameter	Incompatibility between the controllers has been found.
+Message	
+1st Line Message	Incompatibility between the controllers has been found (Inconsistent Host Board 6 HW setting ID. Loc: 0x#, Alt: 0x#).
+Old Message	Inconsistent Host Board 6 HW Settings ID.(Loc:0x%x,Alt:0x%x)
+Cause	
+Action	Contact technical support for changing the controller
+Event ID	2101080E
+Severity	Error
+Category-Module	HW-CONTROLLER
+Prefix Parameter	Incompatibility between the controllers has been found.
+Message	
+1st Line Message	Incompatibility between the controllers has been found (Inconsistent Host Board 7 HW setting ID. Loc: 0x#, Alt: 0x#).
+Old Message	Inconsistent Host Board 7 HW Settings ID.(Loc:0x%x,Alt:0x%x)
+Cause	
+Action	Contact technical support for changing the controller
+Event ID	2101080F
+Severity	Error
+Category-Module	HW-CONTROLLER
+Prefix Parameter	Incompatibility between the controllers has been found.
+Message	
+1st Line Message	Incompatibility between the controllers has been found (Inconsistent Host Board 8 HW setting ID. Loc: 0x#, Alt: 0x#).
+Old Message	Inconsistent Host Board 8 HW Settings ID.(Loc:0x%x,Alt:0x%x)
+Cause	
+Action	Contact technical support for changing the controller
+Event ID	21010810
+Severity	Error
+Category-Module	HW-CONTROLLER
+Prefix Parameter	Incompatibility between the controllers has been found.
+Message	
+1st Line Message	Incompatibility between the controllers has been found (Inconsistent Host Board 9 HW setting ID. Loc: 0x#, Alt: 0x#).
+Old Message	Inconsistent Host Board 9 HW Settings ID.(Loc:0x%x,Alt:0x%x)
+Cause	
+Action	Contact technical support for changing the controller
+Event ID	21010811
+Severity	Error
+Category-Module	HW-CONTROLLER
+Prefix Parameter	Incompatibility between the controllers has been found.
+Message	
+1st Line Message	Incompatibility between the controllers has been found (Inconsistent Host Board 10 HW setting ID. Loc: 0x#, Alt: 0x#).
+Old Message	Inconsistent Host Board 10 HW Settings ID.(Loc:0x%x,Alt:0x%x)
+Cause	
+Action	Contact technical support for changing the controller
+Event ID	31084312
+Severity	Critical Error
+Category-Module	HW-DRIVE
+Prefix Parameter	At least one or more SSDs that the remaining life are less than # month(s), have been detected.
+Message	
+1st Line Message	Incompatibility between the controllers has been found (Inconsistent Host Board 10 HW setting ID. Loc: 0x#, Alt: 0x#).
+Old Message	ALERT: The SSD(s), which remaining life are less than threshold, have been detected.
+Cause	
+Action	Copy and replace the SSD which remaining life is less than the threshold
+Event ID	12018901
+Severity	Warning
+Category-Module	HW-CONTROLLER
+Prefix Parameter	
+Message	The password of the device has been reset.
+1st Line Message	
+Old Message	The device password has been reset to default.
+Cause	Controller password has been reset by default button.
+Action	do nothing or change the device password
+Event ID	020A8B41
+Severity	information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Media scan started
+1st Line Message	
+Old Message	NOTICE: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Starting Media Scan
+Cause	Media scan on a disk drive started.
+Action	
+Event ID	020A8B81
+Severity	information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Media scan started
+1st Line Message	
+Old Message	NOTICE: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Starting Media Scan
+Cause	Media scan on a disk drive started.
+Action	
+Event ID	020A8B43
+Severity	information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Media scan started
+1st Line Message	
+Old Message	NOTICE: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Starting Media Scan
+Cause	Media scan on a disk drive started.
+Action	
+Event ID	020A8B83
+Severity	information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Media scan started
+1st Line Message	
+Old Message	NOTICE: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Starting Media Scan
+Cause	Media scan on a disk drive started.
+Action	
+Event ID	02088C41
+Severity	information
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Media scan completed
+1st Line Message	
+Old Message	NOTICE: Media Scan of CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Completed
+Cause	'Media scan on a disk drive completed.
+Action	
+Event ID	02088C81
+Severity	information
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Media scan completed
+1st Line Message	
+Old Message	NOTICE: Media Scan of CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Completed
+Cause	'Media scan on a disk drive completed.
+Action	
+Event ID	020A8C43
+Severity	information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	The media scan has been completed. Recovered error: #, Unrecovered error: #
+1st Line Message	
+Old Message	ID:%.1x NOTICE: Media Scan of CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Completed (%d,%d)
+Cause	Media scan on a disk drive completed.
+Action	
+Event ID	020A8C83
+Severity	information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	The media scan has been completed. Recovered error: #, Unrecovered error: #
+1st Line Message	
+Old Message	ID:%.1x NOTICE: Media Scan of CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Completed (%d,%d)
+Cause	Media scan on a disk drive completed.
+Action	
+Event ID	22080751
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	The media scan has been aborted.
+1st Line Message	
+Old Message	NOTICE: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Media Scan Aborted
+Cause	Media scan aborted due to:
+1. Operation cancelled manually by user
+2. Drive failure (global and enclosure spare only)
+Action	1. If operation cancelled by users, simply restart it.
+2. If interrupted by drive error, check previous drive event logs for cause of interruption, and replace faulty drive.
+Event ID	22080791
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	The media scan has been aborted.
+1st Line Message	
+Old Message	NOTICE: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Media Scan Aborted
+Cause	Media scan aborted due to:
+1. Operation cancelled manually by user
+2. Drive failure (global and enclosure spare only)
+Action	1. If operation cancelled by users, simply restart it.
+2. If interrupted by drive error, check previous drive event logs for cause of interruption, and replace faulty drive.
+Event ID	220A0747
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	Drive unrecovered media error - #
+Message	Unrecovered media error detected
+1st Line Message	
+Old Message	CHL:.1d ID:%.1d (JBODId:%d SlotNum:%d) WARN: Media Scan Unrecoverable Error Encountered - %lx%08lx
+Cause	Drive media error was found and failed to recover.
+Action	1. Replace the faulty drive.
+2. Restart the drive media scan operation.
+Event ID	220A0787
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	Drive unrecovered media error - #
+Message	Unrecovered media error detected
+1st Line Message	
+Old Message	CHL:.1d ID:%.1d (JBODId:%d SlotNum:%d) WARN: Media Scan Unrecoverable Error Encountered - %lx%08lx
+Cause	Drive media error was found and failed to recover.
+Action	1. Replace the faulty drive.
+2. Restart the drive media scan operation.
+Event ID	22080748
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Media scan stopped
+1st Line Message	Media scan failed
+Old Message	WARN: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Media Scan Failed
+Cause	Drive media error found and media scan operation failed to continue.
+Action	1. Replace faulty drive.
+2. Restart media scan.
+Event ID	22080788
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Media scan stopped
+1st Line Message	Media scan failed
+Old Message	WARN: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Media Scan Failed
+Cause	Drive media error found and media scan operation failed to continue.
+Action	1. Replace faulty drive.
+2. Restart media scan.
+Event ID	220A0749
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Media scan stopped
+1st Line Message	
+Old Message	ID:%.1x WARN: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Media Scan Failed
+Cause	Logical drive media scan operation stopped because a specific drive error was found.
+Action	1. Replace the faulty drive.
+2. Restart logical drive media scan.
+Event ID	220A0789
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Media scan stopped
+1st Line Message	
+Old Message	ID:%.1x WARN: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Media Scan Failed
+Cause	Logical drive media scan operation stopped because a specific drive error was found.
+Action	1. Replace the faulty drive.
+2. Restart logical drive media scan.
+Event ID	02081342
+Severity	Information
+Category-Module	FW-DRVIE
+Prefix Parameter	
+Message	
+1st Line Message	Drive media error - # (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive WARNING: Media Error Encountered - 0x%s (%02x/%02x/%02x)
+Cause	'Media errors found in disk drives.
+Action	If this message occurs frequently, replace the disk drive.
+Event ID	02081382
+Severity	Information
+Category-Module	FW-DRVIE
+Prefix Parameter	
+Message	
+1st Line Message	Drive media error - # (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive WARNING: Media Error Encountered - 0x%s (%02x/%02x/%02x)
+Cause	'Media errors found in disk drives.
+Action	If this message occurs frequently, replace the disk drive.
+Event ID	02081341
+Severity	Information
+Category-Module	FW-DRVIE
+Prefix Parameter	
+Message	
+1st Line Message	Drive media error - # 
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive WARNING: Media Error Encountered - 0x%s (%02x/%02x/%02x)
+Cause	'Media errors found in disk drives.
+Action	If this message occurs frequently, replace the disk drive.
+Event ID	02081381
+Severity	Information
+Category-Module	FW-DRVIE
+Prefix Parameter	
+Message	
+1st Line Message	Drive media error - # 
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive WARNING: Media Error Encountered - 0x%s (%02x/%02x/%02x)
+Cause	'Media errors found in disk drives.
+Action	If this message occurs frequently, replace the disk drive.
+Event ID	01081942
+Severity	Information
+Category-Module	HW-DRVIE
+Prefix Parameter	
+Message	
+1st Line Message	Drive error recovered - # (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive NOTICE: Drive Recovered Error - 0x%s (%02x/%02x/%02x)
+Cause	
+Action	
+Event ID	01081982
+Severity	Information
+Category-Module	HW-DRVIE
+Prefix Parameter	
+Message	
+1st Line Message	Drive error recovered - # (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive NOTICE: Drive Recovered Error - 0x%s (%02x/%02x/%02x)
+Cause	
+Action	
+Event ID	220A0141
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive missing
+1st Line Message	
+Old Message	ID:NA Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Missing
+Cause	Specific member drive of logical drive missing. 
+1. User removed the drive or drive tray not properly inserted.
+2. Drive failed or contains errors.
+3. Backplane connection issue.
+Action	1. Check or reinstall the missing member drive.
+2. Replace the failed drive and engage logical drive rebuild operation manually or automatically to recover logical drive.
+3. Replace the backplane.
+Event ID	220A0181
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive missing
+1st Line Message	
+Old Message	ID:NA Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Missing
+Cause	Specific member drive of logical drive missing. 
+1. User removed the drive or drive tray not properly inserted.
+2. Drive failed or contains errors.
+3. Backplane connection issue.
+Action	1. Check or reinstall the missing member drive.
+2. Replace the failed drive and engage logical drive rebuild operation manually or automatically to recover logical drive.
+3. Replace the backplane.
+Event ID	220A0142
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive failed
+1st Line Message	
+Old Message	ID:NA Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Failure
+Cause	Specific member drive of logical drive failed.
+1. User removed the drive.
+2. Drive failed.
+3. Backplane connection issue.
+Action	1. Insert the drive back.
+2. Replace the backplane.
+Event ID	220A0182
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive failed
+1st Line Message	
+Old Message	ID:NA Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Failure
+Cause	Specific member drive of logical drive failed.
+1. User removed the drive.
+2. Drive failed.
+3. Backplane connection issue.
+Action	1. Insert the drive back.
+2. Replace the backplane.
+Event ID	220A0143
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive removed
+1st Line Message	
+Old Message	ID:NA Logical Drive NOTICE: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Removed
+Cause	Specific drive removal detected.
+Action	Check and reinstall the removed drive.
+Event ID	220A0183
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive removed
+1st Line Message	
+Old Message	ID:NA Logical Drive NOTICE: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Removed
+Cause	Specific drive removal detected.
+Action	Check and reinstall the removed drive.
+Event ID	220A0144
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	A second or third LD member drive failed.
+1st Line Message	
+Old Message	ID:%.1x Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Missing
+Cause	Possible cause:
+1. User removed the drive or the drive tray was not properly inserted.
+2. The drive failed.
+3. Backplane connection issue.
+Action	1. Insert the drive back and rebuild the Logical Drive if needed.
+2. Replace the failed drive and rebuild the logical drive.
+3. Replace the backplane.
+Event ID	220A0184
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	A second or third LD member drive failed.
+1st Line Message	
+Old Message	ID:%.1x Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Missing
+Cause	Possible cause:
+1. User removed the drive or the drive tray was not properly inserted.
+2. The drive failed.
+3. Backplane connection issue.
+Action	1. Insert the drive back and rebuild the Logical Drive if needed.
+2. Replace the failed drive and rebuild the logical drive.
+3. Replace the backplane.
+Event ID	220A0145
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	The first LD member drive failed.
+1st Line Message	
+Old Message	ID:%.1x Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Failure
+Cause	Possible cause:
+1. User removed the drive or the drive tray was not properly inserted.
+2. The drive failed.
+3. Backplane connection issue.
+Action	1. Insert the drive back and rebuild the Logical Drive if needed.
+2. Replace the failed drive and rebuild the logical drive.
+3. Replace the backplane.
+Event ID	220A0185
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	The first LD member drive failed.
+1st Line Message	
+Old Message	ID:%.1x Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Failure
+Cause	Possible cause:
+1. User removed the drive or the drive tray was not properly inserted.
+2. The drive failed.
+3. Backplane connection issue.
+Action	1. Insert the drive back and rebuild the Logical Drive if needed.
+2. Replace the failed drive and rebuild the logical drive.
+3. Replace the backplane.
+Event ID	220A0146
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive member drive removed
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Removed
+Cause	Specific drive removal detected.
+Action	Check and reinstall the removed drive.
+Event ID	220A0186
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive member drive removed
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Removed
+Cause	Specific drive removal detected.
+Action	Check and reinstall the removed drive.
+Event ID	22080641
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	SCSI parity or CRC error
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: SCSI Parity/CRC Error Detected
+Cause	Parity or CRC errors detected between drive and controller.
+Action	1. Wait until error clears automatically, which is usually the case.
+2. If error occours frequently, contact technical support for issue escalation.
+Event ID	22080681
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	SCSI parity or CRC error
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: SCSI Parity/CRC Error Detected
+Cause	Parity or CRC errors detected between drive and controller.
+Action	1. Wait until error clears automatically, which is usually the case.
+2. If error occours frequently, contact technical support for issue escalation.
+Event ID	22080141
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive unexpected select timeout
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Unexpected Select Timeout
+Cause	1. Drive removed or not properly installed.
+2. Drive failed.
+3. Backplane connection issue.
+Action	1. Check and reinstall drive.
+2. Replace the failed drive.
+3. Replace the backplane.
+4. If issue was not fixed, select System -> Export System Information from the latest SANWatch. Contact technical support with System information for issue escalation.
+Event ID	22080181
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive unexpected select timeout
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Unexpected Select Timeout
+Cause	1. Drive removed or not properly installed.
+2. Drive failed.
+3. Backplane connection issue.
+Action	1. Check and reinstall drive.
+2. Replace the failed drive.
+3. Replace the backplane.
+4. If issue was not fixed, select System -> Export System Information from the latest SANWatch. Contact technical support with System information for issue escalation.
+Event ID	21080242
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Gross phase or signal error detected
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Gross Phase/Signal Error Detected
+Cause	1. Abnormal signal found on drive channel. This may result from drive issues.
+2. If several drives encounter this problem, it could be caused by unstable backplane connection.
+3. If several drives encounter this problem in the same expansion enclosure, it could be caused by unstable SAS expansion cable.
+Action	1. Replace the faulty drive if only one reports the error.
+2. For multiple error within single JBOD enclosure, replace the SAS expansion cable.
+3. If (2) can not work, replace the backplane.
+4.  If issue was not fixed, select System -> Export System Information in SANWatch. Contact technical support with System Information for issue escalation.
+Event ID	21080282
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Gross phase or signal error detected
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Gross Phase/Signal Error Detected
+Cause	1. Abnormal signal found on drive channel. This may result from drive issues.
+2. If several drives encounter this problem, it could be caused by unstable backplane connection.
+3. If several drives encounter this problem in the same expansion enclosure, it could be caused by unstable SAS expansion cable.
+Action	1. Replace the faulty drive if only one reports the error.
+2. For multiple error within single JBOD enclosure, replace the SAS expansion cable.
+3. If (2) can not work, replace the backplane.
+4.  If issue was not fixed, select System -> Export System Information in SANWatch. Contact technical support with System Information for issue escalation.
+Event ID	22080541
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive I/O timeout
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Timeout Waiting for I/O to Complete
+Cause	Drive I/O response over timeout value (default 30 seconds) due to:
+1. Unstable drive.
+2. Improper drive-side parameters in RAID system settings.
+Action	1. Replace faulty drive.
+2. Check the setting and modify it to default value.
+Event ID	22080581
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive I/O timeout
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Timeout Waiting for I/O to Complete
+Cause	Drive I/O response over timeout value (default 30 seconds) due to:
+1. Unstable drive.
+2. Improper drive-side parameters in RAID system settings.
+Action	1. Replace faulty drive.
+2. Check the setting and modify it to default value.
+Event ID	22080741
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Data overrun or underrun
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Data Overrun/Underrun Detected
+Cause	Data overrun/underrun occurred between hard drive and controller.
+Action	1. Errors typically clear automatically.
+2. If unresolved, replace the hard drive.
+Event ID	22080781
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Data overrun or underrun
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Data Overrun/Underrun Detected
+Cause	Data overrun/underrun occurred between hard drive and controller.
+Action	1. Errors typically clear automatically.
+2. If unresolved, replace the hard drive.
+Event ID	22080842
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Invalid status or sense data received (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Invalid Status/Sense Data Received (%02x/%02x/%02x)
+Cause	Invalid status reported by drive.
+Action	1. Error typically clears automatically.
+2. If unresolved, contact technical support for issue escalation.
+Event ID	22080882
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Invalid status or sense data received (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Invalid Status/Sense Data Received (%02x/%02x/%02x)
+Cause	Invalid status reported by drive.
+Action	1. Error typically clears automatically.
+2. If unresolved, contact technical support for issue escalation.
+Event ID	22080841
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Invalid status or sense data received
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Invalid Status/Sense Data Received
+Cause	Invalid status data reports by drive.
+Action	1. Error typically clears automatically.
+2. If unresolved, contact technical support for issue escalation.
+Event ID	22080881
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Invalid status or sense data received
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Invalid Status/Sense Data Received
+Cause	Invalid status data reports by drive.
+Action	1. Error typically clears automatically.
+2. If unresolved, contact technical support for issue escalation.
+Event ID	22081142
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive not ready detected (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Unexpected Drive Not Ready (%02x/%02x/%02x)
+Cause	Drive signal contains errors.
+Action	1. Replace the problematic hard drive.
+2. If issue was not fixed, select System -> Export System Information from the latest SANWatch. Contact technical support with System information for issue escalation.
+Event ID	22081182
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive not ready detected (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Unexpected Drive Not Ready (%02x/%02x/%02x)
+Cause	Drive signal contains errors.
+Action	1. Replace the problematic hard drive.
+2. If issue was not fixed, select System -> Export System Information from the latest SANWatch. Contact technical support with System information for issue escalation.
+Event ID	22081141
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive not ready detected
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Unexpected Drive Not Ready
+Cause	Drive signal contains errors.
+Action	1. Replace the problematic hard drive.
+2. If issue was not fixed, select System -> Export System Information from the latest SANWatch. Contact technical support with System information for issue escalation.
+Event ID	22081181
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive not ready detected
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Unexpected Drive Not Ready
+Cause	Drive signal contains errors.
+Action	1. Replace the problematic hard drive.
+2. If issue was not fixed, select System -> Export System Information from the latest SANWatch. Contact technical support with System information for issue escalation.
+Event ID	22081442
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Unit attention received (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Unit Attention Received (%02x/%02x/%02x)
+Cause	LUN (unit) access issue reported from drive. System usually will retry and recover the drive condition. If the drive condition is bad, system retry may fail and results in drive failure or missing.
+Action	1. Replace drive if drive failure or missing is reported.
+2. If issue was not fixed, select System -> Export System Information in SANWatch or Embedded RAIDWatch. Contact technical support with System information for issue escalation.
+Event ID	22081482
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Unit attention received (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Unit Attention Received (%02x/%02x/%02x)
+Cause	LUN (unit) access issue reported from drive. System usually will retry and recover the drive condition. If the drive condition is bad, system retry may fail and results in drive failure or missing.
+Action	1. Replace drive if drive failure or missing is reported.
+2. If issue was not fixed, select System -> Export System Information in SANWatch or Embedded RAIDWatch. Contact technical support with System information for issue escalation.
+Event ID	22081441
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Unit attention received
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Unit Attention Received (%02x/%02x/%02x)
+Cause	Unit attention received on drive.
+Action	1. Error typically clears automatically.
+2. If unresolved, contact technical support for issue escalation.
+Event ID	22081481
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Unit attention received
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Target WARNING: Unit Attention Received (%02x/%02x/%02x)
+Cause	Unit attention received on drive.
+Action	1. Error typically clears automatically.
+2. If unresolved, contact technical support for issue escalation.
+Event ID	22081242
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Drive failed.
+1st Line Message	Drive hardware error detected (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Drive HW Error (%02x/%02x/%02x)
+Cause	Drive diagnostic reported failure.
+Action	Replace the failed drive.
+Event ID	22081282
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Drive failed.
+1st Line Message	Drive hardware error detected (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Drive HW Error (%02x/%02x/%02x)
+Cause	Drive diagnostic reported failure.
+Action	Replace the failed drive.
+Event ID	22081241
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Drive failed.
+1st Line Message	Drive hardware error detected (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Drive HW Error (%02x/%02x/%02x)
+Cause	Drive diagnostic reported failure.
+Action	Replace the failed drive.
+Event ID	22081281
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Drive failed.
+1st Line Message	Drive hardware error detected (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Drive HW Error (%02x/%02x/%02x)
+Cause	Drive diagnostic reported failure.
+Action	Replace the failed drive.
+Event ID	22081842
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive command aborted (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Aborted Command (%02x/%02x/%02x)
+Cause	Disk drive commands aborted due to drive failure.
+Action	Replace the failed drive.
+Event ID	22081882
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive command aborted (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Aborted Command (%02x/%02x/%02x)
+Cause	Disk drive commands aborted due to drive failure.
+Action	Replace the failed drive.
+Event ID	22081841
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive command aborted
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Aborted Command
+Cause	Disk drive commands aborted due to drive failure.
+Action	Replace the failed drive.
+Event ID	22081881
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive command aborted
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Aborted Command
+Cause	Disk drive commands aborted due to drive failure.
+Action	Replace the failed drive.
+Event ID	22081542
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Unexpected sense data received (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Unexpected Sense Received (%02x/%02x/%02x)
+Cause	Unexpected sense data reported from disk due to:
+1. Drive issue
+2. Slot issue
+3. JBOD SAS cable issue
+Action	1. If the issue happens on only single drive, replace the drive.
+2. If the issue happens on a large number of drives (ex. every drives in an enclosure), check and replace the SAS cable base on the slot A path or slot B path. 
+3. If the issue remains after disk drive or SAS cable have been replaced, select System -> Export System Information from the latest SANWatch. Contact technical support with System information for issue escalation.
+Event ID	22081582
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Unexpected sense data received (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Unexpected Sense Received (%02x/%02x/%02x)
+Cause	Unexpected sense data reported from disk due to:
+1. Drive issue
+2. Slot issue
+3. JBOD SAS cable issue
+Action	1. If the issue happens on only single drive, replace the drive.
+2. If the issue happens on a large number of drives (ex. every drives in an enclosure), check and replace the SAS cable base on the slot A path or slot B path. 
+3. If the issue remains after disk drive or SAS cable have been replaced, select System -> Export System Information from the latest SANWatch. Contact technical support with System information for issue escalation.
+Event ID	22081541
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Unexpected sense data received (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Unexpected Sense Received
+Cause	Unexpected sense data reported from disk due to:
+1. Drive issue
+2. Slot issue
+3. JBOD SAS cable issue
+Action	1. If the issue happens on only single drive, replace the drive.
+2. If the issue happens on a large number of drives (ex. every drives in an enclosure), check and replace the SAS cable base on the slot A path or slot B path. 
+3. If the issue remains after disk drive or SAS cable have been replaced, select System -> Export System Information from the latest SANWatch. Contact technical support with System information for issue escalation.
+Event ID	22081581
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Unexpected sense data received (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Unexpected Sense Received
+Cause	Unexpected sense data reported from disk due to:
+1. Drive issue
+2. Slot issue
+3. JBOD SAS cable issue
+Action	1. If the issue happens on only single drive, replace the drive.
+2. If the issue happens on a large number of drives (ex. every drives in an enclosure), check and replace the SAS cable base on the slot A path or slot B path. 
+3. If the issue remains after disk drive or SAS cable have been replaced, select System -> Export System Information from the latest SANWatch. Contact technical support with System information for issue escalation.
+Event ID	02081741
+Severity	Information
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive error block reassigned - #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Block Successfully Reassigned - 0x%s
+Cause	'Writing to drives reassigned due to bad blocks.
+Media errors found in disk drives.
+Action	If this message occurs frequently, replace the disk drive
+Event ID	02081781
+Severity	Information
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive error block reassigned - #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Block Successfully Reassigned - 0x%s
+Cause	'Writing to drives reassigned due to bad blocks.
+Media errors found in disk drives.
+Action	If this message occurs frequently, replace the disk drive
+Event ID	22081642
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive error block failed to reassign - # (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Block Reassignment Failed - 0x%s (%02x/%02x/%02x)
+Cause	Drive write media error reported internally inside the drive and cause data reassignment failed.
+Action	Replace the hard drive.
+Event ID	22081682
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive error block failed to reassign - # (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Block Reassignment Failed - 0x%s (%02x/%02x/%02x)
+Cause	Drive write media error reported internally inside the drive and cause data reassignment failed.
+Action	Replace the hard drive.
+Event ID	22081641
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive error block failed to reassign - # (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Block Reassignment Failed - 0x%s
+Cause	Write media error reported within the drive, but hard drive reassignment to avoid bad block failed.
+Action	Replace the hard drive.
+Event ID	22081681
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Drive error block failed to reassign - # (#)
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive WARNING: Block Reassignment Failed - 0x%s
+Cause	Write media error reported within the drive, but hard drive reassignment to avoid bad block failed.
+Action	Replace the hard drive.
+Event ID	02084341
+Severity	Information
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	
+1st Line Message	Drive media error recovered - #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) NOTICE:Media Error Recovered-0x%s
+Cause	Data on bad blocks restored.
+Action	
+Event ID	02084381
+Severity	Information
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	
+1st Line Message	Drive media error recovered - #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) NOTICE:Media Error Recovered-0x%s
+Cause	Data on bad blocks restored.
+Action	
+Event ID	22084342
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Unrecovered drive media error detected
+1st Line Message	Unrecoverable media error - #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) ALERT:Media Error Unrecoverable-0x%s
+Cause	Drive damaged physically and became unreliable.
+Action	Replace faulty drives.
+Event ID	22084382
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Unrecovered drive media error detected
+1st Line Message	Unrecoverable media error - #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) ALERT:Media Error Unrecoverable-0x%s
+Cause	Drive damaged physically and became unreliable.
+Action	Replace faulty drives.
+Event ID	0208C141
+Severity	Information
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive scanned
+1st Line Message	
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Scan Drive Successful
+Cause	'Scanning disk drive completed without errors.
+Action	'No action required.
+Event ID	0208C181
+Severity	Information
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive scanned
+1st Line Message	
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Scan Drive Successful
+Cause	'Scanning disk drive completed without errors.
+Action	'No action required.
+Event ID	1208C142
+Severity	Warning
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Exiled drive detected
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Exiled Drive Detected
+Cause	Unstable LD member drive used to be failed once would become Exiled drive after rebooting RAID subsystem or re-inserting the failed drive.
+Action	Replace the Exiled drive with a new drive for LD rebuilding.
+Event ID	1208C182
+Severity	Warning
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error detected
+1st Line Message	Exiled drive detected
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Exiled Drive Detected
+Cause	Unstable LD member drive used to be failed once would become Exiled drive after rebooting RAID subsystem or re-inserting the failed drive.
+Action	Replace the Exiled drive with a new drive for LD rebuilding.
+Event ID	2108C143
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Unsupported drive detected
+1st Line Message	Unsupported code: #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Unsupported Drive Detected(0x%08lx)
+Cause	Drive type (for ESVA only) or license is invalid and not supported by RAID subsystem.
+Action	1. Replace unrecognized drive with drive supplied by Infortrend.
+2. If issue was not fixed, select System -> Export System Information from the latest SANWatch or embedded RAIDWatch. Contact technical support with System information for issue escalation.
+Event ID	2108C183
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Unsupported drive detected
+1st Line Message	Unsupported code: #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Unsupported Drive Detected(0x%08lx)
+Cause	Drive type (for ESVA only) or license is invalid and not supported by RAID subsystem.
+Action	1. Replace unrecognized drive with drive supplied by Infortrend.
+2. If issue was not fixed, select System -> Export System Information from the latest SANWatch or embedded RAIDWatch. Contact technical support with System information for issue escalation.
+Event ID	2108C144
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Unsupported drive detected
+1st Line Message	Incorrect drive bundle ID: #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Unsupported Drive Detected(0x%04lx)
+Cause	Drive with incorrect bundle ID found in subsystem.
+Action	1. Replace unsupported drives with the one supplied by Infortrend.
+2. If issue was not fixed, select System -> Export System Information from the latest SANWatch or embedded RAIDWatch. Contact technical support with System information for issue escalation.
+Event ID	2108C184
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Unsupported drive detected
+1st Line Message	Incorrect drive bundle ID: #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Unsupported Drive Detected(0x%04lx)
+Cause	Drive with incorrect bundle ID found in subsystem.
+Action	1. Replace unsupported drives with the one supplied by Infortrend.
+2. If issue was not fixed, select System -> Export System Information from the latest SANWatch or embedded RAIDWatch. Contact technical support with System information for issue escalation.
+Event ID	2108C145
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Unsupported drive detected
+1st Line Message	Drive bundle code not supported. ID: #, code: #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Unsupported Drive Detected(0x%04lx,0x%04lx)
+Cause	Drive with unsupported bundle code found in subsystem.
+Action	1. Replace unsupported drive with the one supplied by Infortrend.
+2. If issue was not fixed, select System -> Export System Information from the latest SANWatch or embedded RAIDWatch. Contact technical support with System information for issue escalation.
+Event ID	2108C185
+Severity	Error
+Category-Module	HW-DRIVE
+Prefix Parameter	
+Message	Unsupported drive detected
+1st Line Message	Drive bundle code not supported. ID: #, code: #
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Unsupported Drive Detected(0x%04lx,0x%04lx)
+Cause	Drive with unsupported bundle code found in subsystem.
+Action	1. Replace unsupported drive with the one supplied by Infortrend.
+2. If issue was not fixed, select System -> Export System Information from the latest SANWatch or embedded RAIDWatch. Contact technical support with System information for issue escalation.
+Event ID	2108C147
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive detection failed
+1st Line Message	
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Scan Drive Failed
+Cause	System fail to scan in drive due to:
+1. disk hardware issue
+2. enclosure hardware issue
+Action	1. Reinsert disk. 
+2. If problem still persist, or if disk failure event also occurs, replace disk.
+3. If problem still persist, replace the enclosure.
+Event ID	2108C187
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive detection failed
+1st Line Message	
+Old Message	CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Drive NOTICE: Scan Drive Failed
+Cause	System fail to scan in drive due to:
+1. disk hardware issue
+2. enclosure hardware issue
+Action	1. Reinsert disk. 
+2. If problem still persist, or if disk failure event also occurs, replace disk.
+3. If problem still persist, replace the enclosure.
+Event ID	12084243
+Severity	Warning
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive SMART error state detected
+1st Line Message	
+Old Message	WARNING:SMART-CH %.1d ID:%.1d (JBODId:%d SlotNum:%d) Predictable Failure Detected
+Cause	Drive SMART error threshold exceeded.
+Action	1. Clone and replace problematic drive.
+2. Replace the original cloned drive with new one.
+Event ID	12084283
+Severity	Warning
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive SMART error state detected
+1st Line Message	
+Old Message	WARNING:SMART-CH %.1d ID:%.1d (JBODId:%d SlotNum:%d) Predictable Failure Detected
+Cause	Drive SMART error threshold exceeded.
+Action	1. Clone and replace problematic drive.
+2. Replace the original cloned drive with new one.
+Event ID	12084244
+Severity	Warning
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error recovery procedure started
+1st Line Message	Drive contains SMART errors
+Old Message	WARNING:SMART-CH %.1d ID:%.1d (JBODId:%d SlotNum:%d) Predictable Failure Detected-Starting Clone
+Cause	Drive SMART errors was found and trigger the clone opearion for replacement.
+Action	No action required except for replacing the cloned disk that has errors when recovery procedure is completed.
+Event ID	12084284
+Severity	Warning
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error recovery procedure started
+1st Line Message	Drive contains SMART errors
+Old Message	WARNING:SMART-CH %.1d ID:%.1d (JBODId:%d SlotNum:%d) Predictable Failure Detected-Starting Clone
+Cause	Drive SMART errors was found and trigger the clone opearion for replacement.
+Action	No action required except for replacing the cloned disk that has errors when recovery procedure is completed.
+Event ID	22084245
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error recovery procedure started
+1st Line Message	Clone failed
+Old Message	WARNING:SMART-CH %.1d ID:%.1d (JBODId:%d SlotNum:%d) Predictable Failure Detected-Clone Failed
+Cause	Drive data clone operation stopped due to drive failure.
+Action	1. Replace the failed drive.
+2. Restart clone operation manually.
+Event ID	22084285
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	Drive error recovery procedure started
+1st Line Message	Clone failed
+Old Message	WARNING:SMART-CH %.1d ID:%.1d (JBODId:%d SlotNum:%d) Predictable Failure Detected-Clone Failed
+Cause	Drive data clone operation stopped due to drive failure.
+Action	1. Replace the failed drive.
+2. Restart clone operation manually.
+Event ID	020AA141
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive clone resumed
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Continue Clone Operation
+Cause	Cloning a drive in a logical drive ongoing.
+Action	
+Event ID	020AA181
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive clone resumed
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Continue Clone Operation
+Cause	Cloning a drive in a logical drive ongoing.
+Action	
+Event ID	020AA142
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive clone started
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Starting Clone
+Cause	Cloning a drive in a logical drive started.
+Action	
+Event ID	020AA182
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive clone started
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Starting Clone
+Cause	Cloning a drive in a logical drive started.
+Action	
+Event ID	020AA241
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive copy and replace completed
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Copy and Replace Completed
+Cause	Copying and replacing a drive in a logical drive completed.
+Action	
+Event ID	020AA281
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive copy and replace completed
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Copy and Replace Completed
+Cause	Copying and replacing a drive in a logical drive completed.
+Action	
+Event ID	020AA242
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive clone completed
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Clone Completed
+Cause	Cloning a drive in a logical drive completed.
+Action	
+Event ID	020AA282
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive clone completed
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Clone Completed
+Cause	Cloning a drive in a logical drive completed.
+Action	
+Event ID	220A1141
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive clone failed
+1st Line Message	
+Old Message	ID:%.1x Logical Drive ALERT:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Clone Failed
+Cause	Drive data clone operation stopped in a specific logical drive because of drive failure.
+Action	1. Replace the failed drive.
+2. Restart the clone operation manually.
+Event ID	220A1181
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive clone failed
+1st Line Message	
+Old Message	ID:%.1x Logical Drive ALERT:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Clone Failed
+Cause	Drive data clone operation stopped in a specific logical drive because of drive failure.
+Action	1. Replace the failed drive.
+2. Restart the clone operation manually.
+Event ID	220A1142
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive clone aborted
+1st Line Message	
+Old Message	ID:%.1x Logical Drive ALERT:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Clone Aborted
+Cause	Drive data clone operation stopped in a specific logical drive due to:
+1. User cancelled the operation manually.
+2. Source drive failed during the clone operation.
+3. Target drive failed during the clone operation.
+Action	1. Restart the operation manually.
+2. If a spare drive is available, the rebuild operation will start automatically.
+3. If there is no spare drive, rebuild will use the target drive as a spare before cloning.
+4. Replace the failed target drive.
+Event ID	220A1182
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Drive clone aborted
+1st Line Message	
+Old Message	ID:%.1x Logical Drive ALERT:CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d) Clone Aborted
+Cause	Drive data clone operation stopped in a specific logical drive due to:
+1. User cancelled the operation manually.
+2. Source drive failed during the clone operation.
+3. Target drive failed during the clone operation.
+Action	1. Restart the operation manually.
+2. If a spare drive is available, the rebuild operation will start automatically.
+3. If there is no spare drive, rebuild will use the target drive as a spare before cloning.
+4. Replace the failed target drive.
+Event ID	21011001
+Severity	Error
+Category-Module	HW-CONTROLLER
+Prefix Parameter	
+Message	The secondary controller is incompatible and it is not allowed to boot up.
+1st Line Message	
+Old Message	The secondary controller is incompatible and it is not allowed to boot up.
+Cause	
+Action	
+Event ID	21011002
+Severity	Error
+Category-Module	HW-CONTROLLER
+Prefix Parameter	
+Message	The size of memory installed in the secondary controller is inconsistent.
+1st Line Message	
+Old Message	The size of memory installed in the secondary controller is inconsistent.
+Cause	
+Action	
+Event ID	20011003
+Severity	Error
+Category-Module	Generic-CONTROLLER
+Prefix Parameter	
+Message	The secondary controller is not for the enclosure, and it contains unsaved write cache data.
+1st Line Message	
+Old Message	The secondary controller is not for the enclosure, and it contains unsaved write cache data.
+Cause	
+Action	
+Event ID	22011004
+Severity	Error
+Category-Module	FW-CONTROLLER
+Prefix Parameter	
+Message	The firmware of the secondary controller is incompatible.
+1st Line Message	
+Old Message	The firmware of the secondary controller is incompatible.
+Cause	
+Action	
+Event ID	22011005
+Severity	Error
+Category-Module	FW-CONTROLLER
+Prefix Parameter	
+Message	The cache memory range of the secondary controller is incompatible.
+1st Line Message	
+Old Message	The cache memory range of the secondary controller is incompatible.
+Cause	
+Action	
+Event ID	20011001
+Severity	Error
+Category-Module	Generic-CONTROLLER
+Prefix Parameter	
+Message	The secondary controller is not allowed to boot up because the fatal failed LD contains unsaved write cache data.
+1st Line Message	
+Old Message	The secondary controller is not allowed to boot up because the fatal failed LD contains unsaved write cache data.
+Cause	
+Action	
+Event ID	20011002
+Severity	Error
+Category-Module	Generic-CONTROLLER
+Prefix Parameter	
+Message	The secondary controller is not allowed to boot up and is waiting for the write cache data recovery.
+1st Line Message	
+Old Message	The secondary controller is not allowed to boot up and is waiting for the write cache data recovery.
+Cause	
+Action	
+Event ID	20011006
+Severity	Error
+Category-Module	Generic-CONTROLLER
+Prefix Parameter	
+Message	The secondary controller is not allowed to boot up because it contains backed-up data which are not found in primary controller.
+1st Line Message	
+Old Message	The secondary controller is not allowed to boot up because the backed-up cache data can not be found in primary controller.
+Cause	
+Action	
+Event ID	120B0802
+Severity	Warning
+Category-Module	FW-LV
+Prefix Parameter	
+Message	Logical volume cache data purged
+1st Line Message	
+Old Message	LV:%d Logical Volume WARNING: Cache Data Purged
+Cause	
+Action	
+Event ID	120A0803
+Severity	Warning
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive cache data purged
+1st Line Message	
+Old Message	LG:%d Logical Drive WARNING: Cache Data Purged
+Cause	
+Action	
+Event ID	220A4205
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive bad data block detected and marked
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	220A4206
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Unprotected block on the logical drive detected and marked
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	120A4207
+Severity	Warning
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Unprotected block on the logical drive detected and marked
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	220A4208
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Unprotected block on the logical drive detected and marked
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	220A4405
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive inconsistent parity block detected
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	020A4406
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive inconsistent parity block recovered
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	220A4407
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive media error detected
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	120A4408
+Severity	Warning
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive media error recovered
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	2208C148
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	The 4K sector drive is unsupported.
+1st Line Message	
+Old Message	CHL:%.1d ID:%.1d Drive NOTICE: Scan Drive Failed
+Cause	System fail to scan in drive due to:
+1. disk hardware issue
+2. enclosure hardware issue
+Action	1. Reinsert disk. 
+2. If problem still persist, or if disk failure event also occurs, replace disk.
+3. If problem still persist, replace the enclosure.
+Event ID	2208C188
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	The 4K sector drive is unsupported.
+1st Line Message	
+Old Message	CHL:%.1d ID:%.1d Drive NOTICE: Scan Drive Failed
+Cause	System fail to scan in drive due to:
+1. disk hardware issue
+2. enclosure hardware issue
+Action	1. Reinsert disk. 
+2. If problem still persist, or if disk failure event also occurs, replace disk.
+3. If problem still persist, replace the enclosure.
+Event ID	10190001
+Severity	Warning
+Category-Module	Generic-AGENT
+Prefix Parameter	
+Message	User # failed to logged in from # via # due to authorization failure.
+1st Line Message	
+Old Message	
+Cause	user logged in with incorrect username or password
+Action	
+Event ID	00190002
+Severity	Information
+Category-Module	Generic-AGENT
+Prefix Parameter	
+Message	User # logged in from # via #.
+1st Line Message	
+Old Message	
+Cause	user has logged in
+Action	
+Event ID	020D1501
+Severity	Information
+Category-Module	FW-LICENSE
+Prefix Parameter	
+Message	The trial function of EonCloud Gateway will expire and be disabled in # day(s).
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	01091E01
+Severity	Information
+Category-Module	HW-CHANNEL
+Prefix Parameter	
+Message	The configured channel speed (# Gb) does not match the SFP speed (# Gb).
+1st Line Message	
+Old Message	CH:%d Invalid %dG SFP installation detected while host board mode is %dG
+Cause	
+Action	Change the SFP with compatible speed.
+Event ID	32091F01
+Severity	Critical Error
+Category-Module	FW-CHANNEL
+Prefix Parameter	
+Message	Channel # is down due to unexpected critical errors.
+1st Line Message	
+Old Message	Channel %d is down due to unexpected critical errors. (pci reset fail, port is disabled. statusReg=%d errReg1=%d errReg2=%d)
+Cause	The chip firmware may encounter some error and unable to recover.
+Action	Reboot to recover port function.
+Event ID	220A0147
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	A second or third LD member drive failed.
+1st Line Message	
+Old Message	Name:%s Id:%s Pool Name:%s ID:%.1x Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Missing
+Cause	Possible cause:
+1. User removed the drive or the drive tray was not properly inserted.
+2. The drive failed.
+3. Backplane connection issue.
+Action	1. Insert the drive back and rebuild the Logical Drive if needed.
+2. Replace the failed drive and rebuild the logical drive.
+3. Replace the backplane.
+Event ID	220A0187
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	A second or third LD member drive failed.
+1st Line Message	
+Old Message	Name:%s Id:%s Pool Name:%s ID:%.1x Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Missing
+Cause	Possible cause:
+1. User removed the drive or the drive tray was not properly inserted.
+2. The drive failed.
+3. Backplane connection issue.
+Action	1. Insert the drive back and rebuild the Logical Drive if needed.
+2. Replace the failed drive and rebuild the logical drive.
+3. Replace the backplane.
+Event ID	220A0148
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	The first LD member drive failed.
+1st Line Message	
+Old Message	Name:%s Id:%s Pool Name:%s ID:%.1x Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Failure
+Cause	Possible cause:
+1. User removed the drive or the drive tray was not properly inserted.
+2. The drive failed.
+3. Backplane connection issue.
+Action	1. Insert the drive back and rebuild the Logical Drive if needed.
+2. Replace the failed drive and rebuild the logical drive.
+3. Replace the backplane.
+Event ID	220A0188
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	The first LD member drive failed.
+1st Line Message	
+Old Message	Name:%s Id:%s Pool Name:%s ID:%.1x Logical Drive ALERT: CHL:%.1d ID:%.1d (JBODId:%d SlotNum:%d)  Drive Failure
+Cause	Possible cause:
+1. User removed the drive or the drive tray was not properly inserted.
+2. The drive failed.
+3. Backplane connection issue.
+Action	1. Insert the drive back and rebuild the Logical Drive if needed.
+2. Replace the failed drive and rebuild the logical drive.
+3. Replace the backplane.
+Event ID	020A8305
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive rebuild started
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE: Starting Rebuild
+Cause	'Rebuilding a logical drive started
+Action	
+Event ID	020A8306
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive rebuild started
+1st Line Message	
+Old Message	ID:%.1x Logical Drive NOTICE: Starting Rebuild
+Cause	'Rebuilding a logical drive started
+Action	
+Event ID	020A8307
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive rebuild started
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	020A8308
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive rebuild started
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	020A8309
+Severity	Information
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Logical drive rebuild started
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	121C0101
+Severity	Warning
+Category-Module	FW-SNMP
+Prefix Parameter	
+Message	Failed to load the SNMP settings. The system has applied the default SNMP settings.
+1st Line Message	
+Old Message	Failed to load the SNMP settings. The system has applied the default SNMP settings. (Flag: %x)
+Cause	
+Action	
+Event ID	121C0102
+Severity	Warning
+Category-Module	FW-SNMP
+Prefix Parameter	
+Message	Failed to load the SNMP settings. The system has applied the default SNMP settings.
+1st Line Message	
+Old Message	Failed to load the SNMP settings. The system has applied the default SNMP settings. (Flag: %x)
+Cause	
+Action	
+Event ID	02190003
+Severity	Information
+Category-Module	FW-AGENT
+Prefix Parameter	
+Message	Firmware updated. The storage device password is synced to this embedded system.
+1st Line Message	
+Old Message	
+Cause	
+Action	
+Event ID	220A0901
+Severity	Error
+Category-Module	FW-LD
+Prefix Parameter	
+Message	Unable to create a logical drive. The system is busy initializing created logical drives.
+1st Line Message	
+Old Message	Unable to create a logical drive. The system is busy initializing created logical drives. (reason: %x, lg idx: %x, ld id: %x)
+Cause	
+Action	
+Event ID	22081B01
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	The MUX board for the SATA drive is not connected, or a drive PHY error is detected.
+1st Line Message	
+Old Message	Enc Ctrl B SATA Drive Chl:%x Slot:%x Expdr(%x) redundant phy is error
+Cause	
+Action	
+Event ID	22081B02
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	The MUX board for the SATA drive is not connected, or a drive PHY error is detected.
+1st Line Message	
+Old Message	JBOD:%x Ctrl B SATA Drive Chl:%x Slot:%x Expdr(%x) redundant phy is error
+Cause	
+Action	
+Event ID	22081B03
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	A drive PHY error is detected.
+1st Line Message	
+Old Message	Enc Ctrl %x, Drive type:%x, Drive Chl:%x Slot:%x Expdr(%x) redundant phy is error
+Cause	
+Action	
+Event ID	22081B04
+Severity	Error
+Category-Module	FW-DRIVE
+Prefix Parameter	
+Message	A drive PHY error is detected.
+1st Line Message	
+Old Message	JBOD:%x Ctrl %x Drive type:%x, Drive Chl:%x Slot:%x Expdr(%x) redundant phy is error
+Cause	
+Action	
+Event ID	12011601
+Severity	Warning
+Category-Module	FW-CONTROLLER
+Prefix Parameter	
+Message	Jumbo frame enabled. The system has run out of memory and disabled the second Ethernet board.
+1st Line Message	Host board: #
+Old Message	Jumbo frame enabled. The system has run out of memory and disabled the second Ethernet board.
+Cause	
+Action	
+Event ID	12011602
+Severity	Warning
+Category-Module	FW-CONTROLLER
+Prefix Parameter	
+Message	The system is rebooted to enable jumbo frame. The system has run out of memory and disabled the second Ethernet board.
+1st Line Message	Host board: #
+Old Message	The system is rebooted to enable jumbo frame. The system has run out of memory and disabled the second Ethernet board.
+Cause	
+Action	
+Event ID	0x82090401
+
+Severity	Information
+Category-Module	Account - User
+Message	{0}'s password has been changed by {1}.
+1st Line Message	{0}'s password has been changed by {1}.
+Cause	User's password has been changed by himself or someone.
+Action	do nothing
+Event ID	0x82090402
+
+Severity	Information
+Category-Module	Account - User
+Message	{0}'s password has expired.
+1st Line Message	{0}'s password has expired.
+Cause	Someone's password expired.
+Action	do nothing
+Event ID	0x82020403
+
+Severity	Information
+Category-Module	System
+Message	The password policy has been enabled.
+1st Line Message	The password policy has been enabled.
+Cause	The password policy has been enabled by someone.
+Action	do nothing
+Event ID	0x82020404
+
+Severity	Information
+Category-Module	System
+Message	The settings of the password policy have been changed.
+1st Line Message	The settings of the password policy have been changed.
+Cause	The settings of password policy have been changed by someone.
+Action	do nothing
+Event ID	0x82020405
+
+Severity	Information
+Category-Module	System
+Message	The password policy has been disabled.
+1st Line Message	The password policy has been disabled.
+Cause	The password policy has been disabled by someone.
+Action	do nothing
+Event ID	0x82050407
+
+Severity	Information
+Category-Module	Service
+Message	The {0} service status has returned to normal.
+1st Line Message	The {0} service status has returned to normal.
+Cause	service is back to normal
+Action	do nothing
+Event ID	0x82410408
+
+Severity	Warning
+Category-Module	HWMonitor_Service
+Message	Service {0} will be reactivated in a few minutes because its status is abnormal.
+1st Line Message	Service {0} will be reactivated in a few minutes because its status is abnormal.
+Cause	Restart the service.
+Action	do nothing
+Event ID	0x8245041A
+
+Severity	Warning
+Category-Module	Service
+Message	Failed to restart the {0} service.
+1st Line Message	Failed to restart the {0} service.
+Cause	Failed to restart the specific service.
+Action	Check the settings and try again.
+Event ID	0x8209040B
+
+Severity	Information
+Category-Module	Account - User
+Message	The user {0} has been created.
+1st Line Message	The user {0} has been created.
+Cause	Create a user account
+Action	Do nothing
+Event ID	0x8209040C
+
+Severity	Information
+Category-Module	Account - User
+Message	The user {0} has been assigned to the following group(s): {1}
+1st Line Message	The user {0} has been assigned to the following group(s): {1}
+Cause	The user has been assigned to group(s)
+Action	Do nothing
+Event ID	0x8209040D
+
+Severity	Information
+Category-Module	Account - User
+Message	The superuser privilege has been assigned to the user {0}.
+1st Line Message	The superuser privilege has been assigned to the user {0}.
+Cause	The superuser privilege has been assigned to a user
+Action	Do nothing
+Event ID	0x8209040E
+
+Severity	Information
+Category-Module	Account - User
+Message	The superuser privilege for user {0} has been stopped.
+1st Line Message	The superuser privilege for user {0} has been stopped.
+Cause	Superuser privilege has been stopped
+Action	Do nothing
+Event ID	0x8209040F
+
+Severity	Information
+Category-Module	Account - User
+Message	The user {0} has been deleted.
+1st Line Message	The user {0} has been deleted.
+Cause	User account has been delete
+Action	Do nothing
+Event ID	0x820A0410
+
+Severity	Information
+Category-Module	Account - Group
+Message	The group {0} has been created.
+1st Line Message	The group {0} has been created.
+Cause	Add a new group
+Action	Do nothing
+Event ID	0x820A0411
+
+Severity	Information
+Category-Module	Account - Group
+Message	The group {0} has been deleted.
+1st Line Message	The group {0} has been deleted.
+Cause	Delete a group
+Action	Do nothing
+Event ID	0x820A0412
+
+Severity	Information
+Category-Module	Account - Group
+Message	The group {0} added the following user(s): {1}
+1st Line Message	The group {0} added the following user(s): {1}
+Cause	Add user(s) to a group
+Action	Do nothing
+Event ID	0x820A0413
+
+Severity	Information
+Category-Module	Account - Group
+Message	The group {0} removed the following user(s): {1}
+1st Line Message	The group {0} removed the following user(s): {1}
+Cause	Remove user(s) from a group
+Action	Do nothing
+Event ID	0x82050414
+
+Severity	Information
+Category-Module	Service
+Message	The {0} service has been started successfully.
+1st Line Message	The {0} service has been started successfully.
+Cause	The specific service has been started
+Action	Do nothing
+Event ID	0x82050415
+
+Severity	Information
+Category-Module	Service
+Message	The {0} service has been restarted successfully.
+1st Line Message	The {0} service has been restarted successfully.
+Cause	The specific service has been restarted
+Action	Do nothing
+Event ID	0x82050416
+
+Severity	Information
+Category-Module	Service
+Message	The {0} service has been stopped successfully.
+1st Line Message	The {0} service has been stopped successfully.
+Cause	The specific service has been stopped
+Action	Do nothing
+Event ID	0x82050417
+
+Severity	Information
+Category-Module	Service
+Message	The configuration of {0} service has been applied successfully.
+1st Line Message	The configuration of {0} service has been applied successfully.
+Cause	The configuration of specific service has been applied.
+Action	Do nothing
+Event ID	0x82450418
+
+Severity	Warning
+Category-Module	Service
+Message	Failed to start the {0} service.
+1st Line Message	Failed to start the {0} service.
+Cause	Failed to start the specific service.
+Action	Check the settings and try again.
+Event ID	0x82850419
+
+Severity	Error
+Category-Module	Service
+Message	Failed to start the {0} service.
+1st Line Message	Failed to start the {0} service.
+Cause	Failed to start the specific service.
+Action	Check the settings and try again.
+Event ID	0x8245041A
+
+Severity	Warning
+Category-Module	Service
+Message	Failed to restart the {0} service.
+1st Line Message	Failed to restart the {0} service.
+Cause	Failed to restart the specific service.
+Action	Check the settings and try again.
+Event ID	0x8285041B
+
+Severity	Error
+Category-Module	Service
+Message	Failed to restart the {0} service.
+1st Line Message	Failed to restart the {0} service.
+Cause	Failed to restart the specific service.
+Action	Check the settings and try again.
+Event ID	0x8245041C
+
+Severity	Warning
+Category-Module	Service
+Message	Failed to stop the {0} service.
+1st Line Message	Failed to stop the {0} service.
+Cause	Failed to stop the specific service.
+Action	Check the settings and try again.
+Event ID	0x8245041E
+
+Severity	Warning
+Category-Module	Service
+Message	Failed to set the configuration of {0} service.
+1st Line Message	Failed to set the configuration of {0} service.
+Cause	Fail to set the configuration of specific service.
+Action	Check the settings and try again.
+Event ID	0x8285041D
+
+Severity	Error
+Category-Module	Service
+Message	Failed to stop the {0} service.
+1st Line Message	Failed to stop the {0} service.
+Cause	Failed to stop the specific service.
+Action	Check the settings and try again.
+Event ID	0x8285041F
+
+Severity	Error
+Category-Module	Service
+Message	Failed to set the configuration of {0} service.
+1st Line Message	Failed to set the configuration of {0} service.
+Cause	Fail to set the configuration of specific service.
+Action	Check the settings and try again.
+Event ID	0x82070420
+
+Severity	Information
+Category-Module	Share
+Message	The {0} has been added into share configuration of {1} protocol successfully.
+1st Line Message	The {0} has been added into share configuration of {1} protocol successfully.
+Cause	The share path via specific protocol has been created.
+Action	Do nothing
+Event ID	0x82070421
+
+Severity	Information
+Category-Module	Share
+Message	The {0} has been removed from share configuration of {1} protocol successfully.
+1st Line Message	The {0} has been removed from share configuration of {1} protocol successfully.
+Cause	The share path via specific protocol has been removed.
+Action	Do nothing
+Event ID	0x82070422
+
+Severity	Information
+Category-Module	Share
+Message	The share configuration of {0} via {1} protocol has been applied successfully.
+1st Line Message	The share configuration of {0} via {1} protocol has been applied successfully.
+Cause	The configuration of the share path via specific protocol has been applied.
+Action	Do nothing
+Event ID	0x82470423
+
+Severity	Warning
+Category-Module	Share
+Message	Failed to add {0} into share configuration of {1} protocol.
+1st Line Message	Failed to add {0} into share configuration of {1} protocol.
+Cause	Fail to create the share path via specific protocol.
+Action	Check the settings and try again.
+Event ID	0x82450424
+
+Severity	Warning
+Category-Module	Share
+Message	Failed to remove {0} from share configuration of {1} protocol.
+1st Line Message	Failed to remove {0} from share configuration of {1} protocol.
+Cause	Fail to remove the share path via specific protocol.
+Action	Check the settings and try again.
+Event ID	0x82450425
+
+Severity	Warning
+Category-Module	Share
+Message	Failed to apply the share configuration of {0} via {1} protocol.
+1st Line Message	Failed to apply the share configuration of {0} via {1} protocol.
+Cause	Fail to apply the configuration of the share path via specific protocol.
+Action	Check the settings and try again.
+Event ID	0x824B0426
+
+Severity	Warning
+Category-Module	RR
+Message	Remote replication task {1} test failed. Target directory {0} invalid.
+1st Line Message	Remote replication task {1} test failed. Target directory {0} invalid.
+Cause	Verify the settings of remote replication task. 
+The target folder is not existed.
+Action	The target folder may be removed. 
+User should assign a valid folder as target. 
+1. Edit the Remote Replication task, 
+or 
+2. Create the folder in remote site.
+Event ID	0x824B0427
+
+Severity	Warning
+Category-Module	RR
+Message	Remote replication task {1} test failed. Host {0} non-responsive.
+1st Line Message	Remote replication task {1} test failed. Host {0} non-responsive.
+Cause	Verify the settings of remote replication task.
+Remote site is no responding.
+Action	Check the status of remote site. (On/off)
+ Check the network setting and status.
+Event ID	0x824B0428
+
+Severity	Warning
+Category-Module	RR
+Message	Remote replication task {1} test failed. Invalid username or password.
+1st Line Message	Remote replication task {1} test failed. Invalid username or password.
+Cause	Verify the settings of remote replication task.
+Username or password to login remote site is incorrect.
+Action	1. Check the username and password. 
+2. The setting of remote site may have changed.
+Event ID	0x820B0429
+
+Severity	Information
+Category-Module	RR
+Message	Remote replication task from {0} to {1}, has been deleted.
+1st Line Message	Remote replication task from {0} to {1}, has been deleted.
+Cause	RR task has been deleted
+Action	N/A
+Event ID	0x820B042B
+
+Severity	Information
+Category-Module	RR
+Message	The backup operation of the remote replication task from {0} to {1} has started.
+1st Line Message	The backup operation of the remote replication task from {0} to {1} has started.
+Cause	RR task has been started
+Action	N/A
+Event ID	0x820B042D
+
+Severity	Information
+Category-Module	RR
+Message	The remote replication task, from {0} to {1} has stopped.
+1st Line Message	The remote replication task, from {0} to {1} has stopped.
+Cause	RR task has been stoped
+Action	N/A
+Event ID	0x820B042F
+
+Severity	Information
+Category-Module	RR
+Message	The restoration of remote replication task from {1} to {0} has begun.
+1st Line Message	The restoration of remote replication task from {1} to {0} has begun.
+Cause	RR task has start to restore
+Action	N/A
+Event ID	0x820B0431
+
+Severity	Information
+Category-Module	RR
+Message	Remote replication task from {0} to {1} has been restored.
+1st Line Message	Remote replication task from {0} to {1} has been restored.
+Cause	Restore RR task has been complete
+Action	N/A
+Event ID	0x820B0433
+
+Severity	Information
+Category-Module	RR
+Message	Remote replication from {0} to {1} has been completed.
+1st Line Message	Remote replication from {0} to {1} has been completed.
+Cause	Execute RR task has been complete
+Action	N/A
+Event ID	0x824B042A
+
+Severity	Warning
+Category-Module	RR
+Message	Fail to delete remote replication task from {0} to {1}.
+1st Line Message	Fail to delete remote replication task from {0} to {1}.
+Cause	code exception
+Action	Check log of HAServer
+Event ID	0x824B042C
+
+Severity	Warning
+Category-Module	RR
+Message	 Failed to backup the remote replication task from {0} to {1}.
+1st Line Message	 Failed to backup the remote replication task from {0} to {1}.
+Cause	1. Target IP is invalid 
+2. Username/password has been changed. 
+3. Network has been borken.
+Action	1. Check network status. 
+2. Check target server IP. 
+3. Check username/password and permission
+Event ID	0x824B042E
+
+Severity	Warning
+Category-Module	RR
+Message	Failed to stop the remote replication task from {0} to {1}.
+1st Line Message	Failed to stop the remote replication task from {0} to {1}.
+Cause	code exception
+Action	Check log of HAServer
+Event ID	0x824B0430
+
+Severity	Warning
+Category-Module	RR
+Message	Fail to restore remote replication task from {1} to {0}.
+1st Line Message	Fail to restore remote replication task from {1} to {0}.
+Cause	1. Target IP is invalid 
+2. Username/password has been changed. 
+3. Network has been borken.
+Action	1. Check network status. 
+2. Check target server IP. 
+3. Check username/password and permission
+Event ID	0x824B0432
+
+Severity	Warning
+Category-Module	RR
+Message	Fail to restore remote replication task from {0} to {1}.
+1st Line Message	Fail to restore remote replication task from {0} to {1}.
+Cause	1. Target IP is invalid 
+2. Username/password has been changed. 
+3. Network has been borken.
+Action	1. Check network status. 
+2. Check target server IP. 
+3. Check username/password and permission
+Event ID	0x824B0434
+
+Severity	Warning
+Category-Module	RR
+Message	Failed to replicate data from {0} to {1}.
+1st Line Message	Failed to replicate data from {0} to {1}.
+Cause	1. Target IP is invalid 
+2. Username/password has been changed. 
+3. Network has been borken.
+Action	1. Check network status. 
+2. Check target server IP. 
+3. Check username/password and permission
+Event ID	0x824B0435
+
+Severity	Warning
+Category-Module	RR
+Message	Remote replication task {0} target folder has insufficient storage capacity.
+1st Line Message	Remote replication task {0} target folder has insufficient storage capacity.
+Cause	The quota of destination folder is full.
+Action	Check the quota of destination folder
+Event ID	0x824B0436
+
+Severity	Warning
+Category-Module	RR
+Message	Network timeout, remote replication from {0} to {1} failed to start.
+1st Line Message	Network timeout, remote replication from {0} to {1} failed to start.
+Cause	1. io is too slow
+2. network problem
+Action	Check the system status, and network situation.
+Event ID	0x824B0438
+
+Severity	Warning
+Category-Module	RR
+Message	Failed to create remote replication task from {0} to {1}.
+1st Line Message	Failed to create remote replication task from {0} to {1}.
+Cause	code exception
+Action	Check log of HAServer
+Event ID	0x824C043A
+
+Severity	Warning
+Category-Module	Schedule
+Message	Failed to create schedule {0}.
+1st Line Message	Failed to create schedule {0}.
+Cause	code exception
+Action	Check log of HAServer
+Event ID	0x824C043C
+
+Severity	Warning
+Category-Module	Schedule
+Message	Failed to enable schedule {0} 
+1st Line Message	Failed to enable schedule {0} 
+Cause	code exception
+Action	Check log of HAServer
+Event ID	0x824C043E
+
+Severity	Warning
+Category-Module	Schedule
+Message	Failed to disable schedule {0}.
+1st Line Message	Failed to disable schedule {0}.
+Cause	code exception
+Action	Check log of HAServer
+Event ID	0x824C0440
+
+Severity	Warning
+Category-Module	Schedule
+Message	Failed to delete schedule {0}.
+1st Line Message	Failed to delete schedule {0}.
+Cause	ceased
+Action	N/A
+Event ID	0x824C0441
+
+Severity	Warning
+Category-Module	Schedule
+Message	Scheduled task {0} is still running, the task will run on the next schedule.
+1st Line Message	Scheduled task {0} is still running, the task will run on the next schedule.
+Cause	Rsync process is still in progress.
+Action	1. Wait 
+2. Change the period
+Event ID	0x82460445
+
+Severity	Warning
+Category-Module	Storage
+Message	Failed to create file system {0}.
+1st Line Message	Failed to create file system {0}.
+Cause	Fail to create a new pool
+Action	N/A
+Event ID	0x82460447
+
+Severity	Warning
+Category-Module	Storage
+Message	Failed to delete file system {0}.
+1st Line Message	Failed to delete file system {0}.
+Cause	Fail to delete pool
+Action	Try again later
+Event ID	0x82460449
+
+Severity	Warning
+Category-Module	Storage
+Message	Fail to create folder {0} in the file system {1}.
+1st Line Message	Fail to create folder {0} in the file system {1}.
+Cause	Fail to delete folder
+Action	N/A
+Event ID	0x820B0437
+
+Severity	Information
+Category-Module	RR
+Message	The remote replication task from {0} to {1} has been created.
+1st Line Message	The remote replication task from {0} to {1} has been created.
+Cause	RR task has been created
+Action	N/A
+Event ID	0x820C0439
+
+Severity	Information
+Category-Module	Schedule
+Message	Schedule {0} has been created.
+1st Line Message	Schedule {0} has been created.
+Cause	Create a schedule.
+Action	N/A
+Event ID	0x820C043B
+
+Severity	Information
+Category-Module	Schedule
+Message	Schedule {0} has been enabled.
+1st Line Message	Schedule {0} has been enabled.
+Cause	Enable a scheduled backup task.
+Action	N/A
+Event ID	0x820C043D
+
+Severity	Information
+Category-Module	Schedule
+Message	Schedule {0} has been disabled.
+1st Line Message	Schedule {0} has been disabled.
+Cause	Disable a scheduled backup task
+Action	N/A
+Event ID	0x820C043F
+
+Severity	Information
+Category-Module	Schedule
+Message	Schedule {0} has been deleted.
+1st Line Message	Schedule {0} has been deleted.
+Cause	Delete a schedule.
+Action	N/A
+Event ID	0x82060442
+
+Severity	Information
+Category-Module	Storage
+Message	{0} Drive inserted.
+1st Line Message	{0} Drive inserted.
+Cause	RAID map a new volume to NAS,
+Action	Do nothing
+Event ID	0x82060443
+
+Severity	Information
+Category-Module	Storage
+Message	{0} Drive unplugged
+1st Line Message	{0} Drive unplugged
+Cause	The drive in the slot has been removed.
+Action	Do nothing
+Event ID	0x82060444
+
+Severity	Information
+Category-Module	Storage
+Message	The file system {0} has been created.
+1st Line Message	The file system {0} has been created.
+Cause	Create a new pool
+Action	Do nothing
+Event ID	0x82060446
+
+Severity	Information
+Category-Module	Storage
+Message	The file system {0} has been deleted.
+1st Line Message	The file system {0} has been deleted.
+Cause	A pool has been deleted.
+Action	Do nothing
+Event ID	0x82060448
+
+Severity	Information
+Category-Module	Storage
+Message	The folder {0} has been created in the file system {1}.
+1st Line Message	The folder {0} has been created in the file system {1}.
+Cause	A folder has been created.
+Action	Do nothing
+Event ID	0x8206044A
+
+Severity	Information
+Category-Module	Storage
+Message	The folder {0} of the file system {1} has been deleted.
+1st Line Message	The folder {0} of the file system {1} has been deleted.
+Cause	The folder has been deleted.
+Action	Do nothing
+Event ID	0x8203044C
+
+Severity	Information
+Category-Module	Controller
+Message	N/A
+1st Line Message	N/A
+Cause	System has been downgraded to single mode.
+Action	Insert another controller or do nothing
+Event ID	0x8203044D
+
+Severity	Information
+Category-Module	Controller
+Message	N/A
+1st Line Message	N/A
+Cause	Controller has been booted
+Action	N/A
+Event ID	0x82020450
+
+Severity	Information
+Category-Module	System
+Message	N/A
+1st Line Message	N/A
+Cause	A controller failure has been detected. The controller failover process will be launched.
+Action	Do nothing
+Event ID	0x82020451
+
+Severity	Information
+Category-Module	System
+Message	N/A
+1st Line Message	N/A
+Cause	The controller failover process has been completed.
+Action	Do nothing
+Event ID	0x82020452
+
+Severity	Information
+Category-Module	System
+Message	N/A
+1st Line Message	N/A
+Cause	The failed controller has been recovered. The failback process will be launched.
+Action	Do nothing
+Event ID	0x82020453
+
+Severity	Information
+Category-Module	System
+Message	N/A
+1st Line Message	N/A
+Cause	The controller failback process has been completed.
+Action	Do nothing
+Event ID	0x82020455
+
+Severity	Information
+Category-Module	Controller
+Message	N/A
+1st Line Message	N/A
+Cause	Controller has been inserted
+Action	N/A
+Event ID	0x82040456
+
+Severity	Information
+Category-Module	Network
+Message	Network connection {0} has been restored.
+1st Line Message	Network connection {0} has been restored.
+Cause	NIC has been restored
+Action	Do nothing
+Event ID	0x82040458
+
+Severity	Information
+Category-Module	Network
+Message	Interface {0} from aggregation group {2} has been restored.
+1st Line Message	Interface {0} from aggregation group {2} has been restored.
+Cause	Trunk port has been restored
+Action	Do nothing
+Event ID	0x8204045A
+
+Severity	Information
+Category-Module	Network
+Message	The address mode of {0} has been set to {2}. The IP address is {3}.
+1st Line Message	The address mode of {0} has been set to {2}. The IP address is {3}.
+Cause	Success to set IP config
+Action	Do nothing
+Event ID	0x8246044B
+
+Severity	Warning
+Category-Module	Storage
+Message	Fail to delete folder {0} of the file system {1}.
+1st Line Message	Fail to delete folder {0} of the file system {1}.
+Cause	Fail to delete folder
+Action	N/A
+Event ID	0x8243044E
+
+Severity	Warning
+Category-Module	Controller
+Message	N/A
+1st Line Message	N/A
+Cause	controller unplug or heartbeat error
+Action	wait remote controller reboot
+Event ID	0x8242044F
+
+Severity	Warning
+Category-Module	System
+Message	N/A
+1st Line Message	N/A
+Cause	power interruption
+Action	Do nothing
+Event ID	0x82420454
+
+Severity	Warning
+Category-Module	Controller
+Message	N/A
+1st Line Message	N/A
+Cause	Controller has been unplugged
+Action	Plug the controller back
+Event ID	0x82440457
+
+Severity	Warning
+Category-Module	Network
+Message	Network connection {0} is disconnected.
+1st Line Message	Network connection {0} is disconnected.
+Cause	NIC failed to restore
+Action	Do nothing
+Event ID	0x82440459
+
+Severity	Warning
+Category-Module	Network
+Message	Interface {0} from aggregation group {2} is abnormal.
+1st Line Message	Interface {0} from aggregation group {2} is abnormal.
+Cause	Trunk port failed to restore
+Action	Do nothing
+Event ID	0x8204045A
+
+Severity	Information
+Category-Module	Network
+Message	The address mode of {0} has been set to {2}. The IP address is {3}.
+1st Line Message	The address mode of {0} has been set to {2}. The IP address is {3}.
+Cause	Success to set IP config
+Action	Do nothing
+Event ID	0x8204045B
+
+Severity	Information
+Category-Module	Network
+Message	The MTU size of {1} has been set to {0}.
+1st Line Message	The MTU size of {1} has been set to {0}.
+Cause	Success to set jumbo frame
+Action	Do nothing
+Event ID	0x8204045C
+
+Severity	Information
+Category-Module	Network
+Message	The DNS server {0} has been added.
+1st Line Message	The DNS server {0} has been added.
+Cause	Success to add dns entry
+Action	Do nothing
+Event ID	0x8204045D
+
+Severity	Information
+Category-Module	Network
+Message	The DNS server {0} has been removed.
+1st Line Message	The DNS server {0} has been removed.
+Cause	Success to remove dns entry
+Action	Do nothing
+Event ID	0x8204045E
+
+Severity	Information
+Category-Module	Network
+Message	The DNS suffix {0} has been added.
+1st Line Message	The DNS suffix {0} has been added.
+Cause	Success to add dns suffix entry
+Action	Do nothing
+Event ID	0x8204045F
+
+Severity	Information
+Category-Module	Network
+Message	The DNS suffix {0} has been removed.
+1st Line Message	The DNS suffix {0} has been removed.
+Cause	Success to remove dns suffix entry
+Action	Do nothing
+Event ID	0x82040460
+
+Severity	Information
+Category-Module	Network
+Message	The port aggregation group {0} has been created.
+1st Line Message	The port aggregation group {0} has been created.
+Cause	Success to add trunk port.
+Action	Do nothing
+Event ID	0x82040461
+
+Severity	Information
+Category-Module	Network
+Message	The port aggregation group {0} has been remmoved.
+1st Line Message	The port aggregation group {0} has been removed.
+Cause	Success to remove trunk port.
+Action	Do nothing
+Event ID	0x82040462
+
+Severity	Information
+Category-Module	Network
+Message	Route rule has been added successfully.
+1st Line Message	Route rule has been added successfully.
+Cause	Success to add an route entry
+Action	Do nothing
+Event ID	0x82040463
+
+Severity	Information
+Category-Module	Network
+Message	Route rule has been removed successfully.
+1st Line Message	Route rule has been removed successfully.
+Cause	Success to remove an route entry
+Action	Do nothing
+Event ID	0x82440464
+
+Severity	Warning
+Category-Module	Network
+Message	Failed to set IP config on interface {0}
+1st Line Message	Failed to set IP config on interface {0}
+Cause	Failed to set IP config
+Action	Do nothing
+Event ID	0x82440465
+
+Severity	Warning
+Category-Module	Network
+Message	Failed to set MTU size to {0} on interface {1}
+1st Line Message	Failed to set MTU size to {0} on interface {1}
+Cause	Failed to set jumbo frame
+Action	Do nothing
+Event ID	0x82440466
+
+Severity	Warning
+Category-Module	Network
+Message	Failed to add DNS server {0}.
+1st Line Message	Failed to add DNS server {0}.
+Cause	Failed to add dns entry
+Action	Do nothing
+Event ID	0x82440467
+
+Severity	Warning
+Category-Module	Network
+Message	Failed to remove DNS server {0}.
+1st Line Message	Failed to remove DNS server {0}.
+Cause	Failed to remove dns entry
+Action	Do nothing
+Event ID	0x82440468
+
+Severity	Warning
+Category-Module	Network
+Message	Failed to add DNS suffix {0}.
+1st Line Message	Failed to add DNS suffix {0}.
+Cause	Failed to add dns suffix entry
+Action	Do nothing
+Event ID	0x82440469
+
+Severity	Warning
+Category-Module	Network
+Message	Failed to remove DNS suffix {0}.
+1st Line Message	Failed to remove DNS suffix {0}.
+Cause	Failed to remove dns suffix entry
+Action	Do nothing
+Event ID	0x8244046A
+
+Severity	Warning
+Category-Module	Network
+Message	Failed to create the port aggregation group {0}.
+1st Line Message	Failed to create the port aggregation group {0}.
+Cause	Failed to add trunk port.
+Action	Do nothing
+Event ID	0x8244046B
+
+Severity	Warning
+Category-Module	Network
+Message	Failed to remove the port aggregation group {0}.
+1st Line Message	Failed to remove the port aggregation group {0}.
+Cause	Failed to remove trunk port.
+Action	Do nothing
+Event ID	0x8244046C
+
+Severity	Warning
+Category-Module	Network
+Message	Failed to add a Route rule.
+1st Line Message	Failed to add a Route rule.
+Cause	Failed to add an route entry
+Action	Do nothing
+Event ID	0x8244046D
+
+Severity	Warning
+Category-Module	Network
+Message	Failed to remove a Route rule.
+1st Line Message	Failed to remove a Route rule.
+Cause	Failed to remove an route entry
+Action	Do nothing
+Event ID	0x8242046E
+
+Severity	Warning
+Category-Module	System
+Message	The usage of the coredump folder is over 90%. Please backup the data as soon as possible.
+1st Line Message	The usage of the coredump folder is over 90%. Please backup the data as soon as possible.
+Cause	Usage of coredump folder is over 90%
+Action	Export the coredump file
+Event ID	0x8246046F
+
+Severity	Warning
+Category-Module	Storage
+Message	The space used by the folder {0} has exceeded the monitoring threshold: {1}.
+1st Line Message	The space used by the folder {0} has exceeded the monitoring threshold: {1}.
+Cause	The space used by the folder has exceeded the monitoring threshold.
+Action	Expand the volume to get more capacity or do nothing
+Event ID	0x820D0470
+
+Severity	Information
+Category-Module	Network - Security
+Message	The ipblock configuration has been applied.
+1st Line Message	The ipblock configuration has been applied.
+Cause	The ipblock configuration has been appilied.
+Action	Do nothing
+Event ID	0x820D0472
+
+Severity	Information
+Category-Module	Network - Security
+Message	The selected ip address has been removed.
+1st Line Message	The selected ip address has been removed.
+Cause	The selected ip address has been removed from ipblock configuration.
+Action	Do nothing
+Event ID	0x824D0471
+
+Severity	Warning
+Category-Module	Network - Security
+Message	Fail to apply the ipblock configuration
+1st Line Message	Fail to apply the ipblock configuration
+Cause	Fail to apply the ipblock configuration.
+Action	Check the settings and try again.
+Event ID	0x824D0473
+
+Severity	Warning
+Category-Module	Network - Security
+Message	Fail to remove the ip address from ipblock configuration.
+1st Line Message	Fail to remove the ip address from ipblock configuration.
+Cause	Fail to removed selected ip address from ipblock configuration..
+Action	Check the settings and try again.
+Event ID	0x824D0474
+
+Severity	Warning
+Category-Module	Network - Security
+Message	{0} was blocked via {1} due to the maximum login attempts exceeded.
+1st Line Message	{0} was blocked via {1} due to the maximum login attempts exceeded.
+Cause	The ip address has been banned due to configuration compliance
+Action	Do nothing
+Event ID	0x824D0475
+
+Severity	Warning
+Category-Module	Network - Security
+Message	N/A
+1st Line Message	N/A
+Cause	Fail to ban ip address on other Controller
+Action	Check the settings and try again.
+Event ID	0x824C0478
+
+Severity	Warning
+Category-Module	Schedule
+Message	Failed to start the schedule {0}.
+1st Line Message	Failed to start the schedule task {0}.
+Cause	Failed to start the schedule task.
+Action	Do nothing
+Event ID	0x824D0479
+
+Severity	Warning
+Category-Module	Network - Security
+Message	Failed to restore the whitelist/blacklist.
+1st Line Message	Failed to restore the whitelist/blacklist.
+Cause	Failed to restore the black/white list.
+Action	Do nothing
+Event ID	0x8245047B
+
+Severity	Warning
+Category-Module	Service
+Message	The LDAP server failed to add the user {0} when importing the users’ list from the CSV file.
+1st Line Message	The LDAP server failed to add the user {0} when importing the users’ list from the CSV file.
+Cause	Failed to add user to LDAP server by import CSV file.
+Action	Check the user account
+Event ID	0x8249047C
+
+Severity	Warning
+Category-Module	Account - User
+Message	The user {0} has nearly reached the quota limit on the volume {1}.
+1st Line Message	The user {0} has nearly reached the quota limit on the volume {1}.
+Cause	User quota has nearly reached the quota limit on the specific volume.
+Action	1. Expand user quota, or
+2. Notify the user.
+Event ID	0x8245047D
+
+Severity	Warning
+Category-Module	Service
+Message	The LDAP server failed to add user(s) in batch mode. (User name prefix: {0}; User name start number: {1}; Number of users: {2}) You can delete the created user(s), or try again with overwriting the existing user(s) later.
+1st Line Message	The LDAP server failed to add user(s) in batch mode. (User name prefix: {0}; User name start number: {1}; Number of users: {2}) You can delete the created user(s), or try again with overwriting the existing user(s) later.
+Cause	Failed to add user by creating user(s) in batch mode.
+Action	1. Check the user list.
+2. Delete the created user(s) and try again.
+3. Or, try again and overwite the existed user(s)
+Event ID	0x8245047E
+
+Severity	Warning
+Category-Module	Service
+Message	The AD/LDAP server has been disconnected. Please check the network connection and server status.
+1st Line Message	The AD/LDAP server has been disconnected. Please check the network connection and server status.
+Cause	AD/LDAP server connection has been disconnected.
+Action	Check the network status between GS device and AD/LDAP server.
+Event ID	0x820D0476
+
+Severity	Information
+Category-Module	Network - Security
+Message	Detect the ip {0} has been unbanned by system
+1st Line Message	Detect the ip {0} has been unbanned by system
+Cause	The ip address has been unbanned due to configuration compliance
+Action	Do nothing
+Event ID	0x820C0477
+
+Severity	Information
+Category-Module	Schedule
+Message	The schedule {0} has started
+1st Line Message	The schedule task {0} has started
+Cause	Schedule task started.
+Action	Do nothing
+Event ID	0x820D047A
+
+Severity	Information
+Category-Module	Network - Security
+Message	User {0} failed to log in from {1} via {2}
+1st Line Message	User {0} failed to log in from {1} via {2}
+Cause	Detect from client ip user login failed via specific services
+Action	Do nothing
+Event ID	0x8205047F
+
+Severity	Information
+Category-Module	Service
+Message	The AD/LDAP server connection has been restored.
+1st Line Message	The AD/LDAP server connection has been restored.
+Cause	AD/LDAP server connection has been restored.
+Action	Do nothing
+Event ID	0x82460480
+
+Severity	Warning
+Category-Module	Storage
+Message	All volumes have been deactivated.
+1st Line Message	All volumes have been deactivated.
+Cause	deactivate NAS pools
+Action	Do nothing
+Event ID	0x82450482
+
+Severity	Warning
+Category-Module	Service
+Message	The setting of port {0} for the service {1} has a conflict with another service. Please check the port settings of the services.
+1st Line Message	The setting of port {0} for the service {1} has a conflict with another service. Please check the port settings of the services.
+Cause	Port conclict
+Action	Check the service settings
+Event ID	0x820E0483
+
+Severity	Information
+Category-Module	Application
+Message	The {0} server has been started successfully.
+1st Line Message	The {0} server has been started successfully.
+Cause	Application server has been started.
+Action	Do nothing
+Event ID	0x820E0484
+
+Severity	Information
+Category-Module	Application
+Message	The {0} server has been restarted successfully.
+1st Line Message	The {0} server has been restarted successfully.
+Cause	Application server has been restarted.
+Action	Do nothing
+Event ID	0x820E0485
+
+Severity	Information
+Category-Module	Application
+Message	The {0} server has been stopped successfully.
+1st Line Message	The {0} server has been stopped successfully.
+Cause	Application server has been stopped.
+Action	Do nothing
+Event ID	0x820E0486
+
+Severity	Information
+Category-Module	Application
+Message	The {0} server has been configured successfully.
+1st Line Message	The {0} server has been configured successfully.
+Cause	Application server has been configured.
+Action	Do nothing
+Event ID	0x824E0487
+
+Severity	Warning
+Category-Module	Application
+Message	Failed to start the {0} server.
+1st Line Message	Failed to start the {0} server.
+Cause	Failed to start the application server.
+Action	Check the settings and try again.
+Event ID	0x824E0488
+
+Severity	Warning
+Category-Module	Application
+Message	Failed to restart the {0} server.
+1st Line Message	Failed to restart the {0} server.
+Cause	Failed to restart the application server.
+Action	Check the settings and try again.
+Event ID	0x824E0489
+
+Severity	Warning
+Category-Module	Application
+Message	Failed to stop the {0} server.
+1st Line Message	Failed to stop the {0} server.
+Cause	Failed to stop the application server
+Action	Check the settings and try again.
+Event ID	0x824E048A
+
+Severity	Warning
+Category-Module	Application
+Message	Failed to configure the {0} server.
+1st Line Message	Failed to configure the {0} server.
+Cause	Failed to configure the application server
+Action	Check the settings and try again.
+Event ID	0x824E048B
+
+Severity	Warning
+Category-Module	Application
+Message	The {0} server has been stopped because the folder for saving temporary data is full or has been deleted. Please check the folder status of {1}.
+1st Line Message	The {0} server has been stopped because the folder for saving temporary data is full or has been deleted. Please check the folder status of {1}.
+Cause	Application has been stopped because of the cache folder has been deleted.
+Action	Check the settings and try again.
+Event ID	0x824E048C
+
+Severity	Warning
+Category-Module	Application
+Message	Failed to back up the LDAP server database because the folder for saving the data may have been deleted. Please check the LDAP server settings.
+1st Line Message	Failed to back up the LDAP server database because the folder for saving the data may have been deleted. Please check the LDAP server settings.
+Cause	The folder for backing-up LDAP server database does not exist.
+Action	Check the settings and try again.
+Event ID	0x824E048D
+
+Severity	Warning
+Category-Module	Application
+Message	N/A
+1st Line Message	N/A
+Cause	The folder for backing-up LDAP server database does not exist on primary controller.
+Action	Check the settings and try again.
+Event ID	0x824E048F
+
+Severity	Warning
+Category-Module	Application
+Message	Failed to start SyncCloud service.
+1st Line Message	Failed to start SyncCloud service.
+Cause	Failed to start SyncCloud service.
+Action	Check settings of the service and netwrok status.
+Try again later.
+Event ID	0x824E0491
+
+Severity	Warning
+Category-Module	Application
+Message	Failed to stop SyncCloud service.
+1st Line Message	Failed to stop SyncCloud service.
+Cause	System busy.
+Action	Try again.
+Event ID	0x820E048E
+
+Severity	Information
+Category-Module	Application
+Message	SyncCloud service started successfully.
+1st Line Message	SyncCloud service started successfully.
+Cause	SyncCloud service started successfully.
+Action	Do nothing
+Event ID	0x820E0490
+
+Severity	Information
+Category-Module	Application
+Message	SyncCloud service stopped successfully.
+1st Line Message	SyncCloud service stopped successfully.
+Cause	SyncCloud service stopped successfully.
+Action	do nothing
+Event ID	0x824E0492
+
+Severity	Warning
+Category-Module	Application
+Message	Failed to fetch SyncCloud config database from {0}. Sync Cloud service has been automatically disabled by system. 
+1st Line Message	Failed to fetch SyncCloud config database from {0}. Sync Cloud service has been automatically disabled by system. 
+Cause	The folder can not be accessed. Or the database crashed.
+Action	Check the database location.
+Event ID	0x82460493
+Severity	Warning
+Category-Module	Storage
+Message	The volume {0} (ID: {1}) for file service cannot be mounted. There is another volume with the same pool/volume name already. Please check the pool/volume name.
+1st Line Message	The volume {0} (ID: {1}) for file service cannot be mounted. There is another volume with the same pool/volume name already. Please check the pool/volume name.
+Cause	There is another volume with the same pool/volume name already.
+Action	Check and change pool/volume name.
+Event ID	0x82460494
+Severity	Warning
+Category-Module	Storage
+Message	The folder {0} size has exceeded the alert threshold of its quota.
+1st Line Message	The folder {0} size has exceeded the alert threshold of its quota.
+Cause	The folder used size exceeds the threshold.
+Action	1. Delete some files/subfolders. 
+2. Extend the quota size.
+Event ID	0x82460495
+Severity	Warning
+Category-Module	Network
+Message	IP address conflict detected, conflicted IP(v4): {0}
+1st Line Message	IP address conflict detected, conflicted IP(v4): {0}
+Cause	IPv4 address conflict detected.
+Action	Change the IP setting
+Event ID	0x82460496
+Severity	Warning
+Category-Module	Network
+Message	IP address conflict detected, conflicted IP(v6): {0}
+1st Line Message	IP address conflict detected, conflicted IP(v6): {0}
+Cause	IPv6 address conflict detected.
+Action	Change the IP setting
+Event ID	0x824E0497
+Severity	Warning
+Category-Module	Application
+Message	Failed to init SyncCloud config database {0}.
+1st Line Message	Failed to init SyncCloud config database {0}.
+Cause	Failed to initial the SyncCloud database.
+Action	Check working folder capacity and try again.
+Event ID	0x824E0498
+Severity	Warning
+Category-Module	Application
+Message	The SyncCloud task, which is owned by {3}, between local folder {0} and remote folder {1} of the provider {2} failed due to network problems.
+1st Line Message	The SyncCloud task, which is owned by {3}, between local folder {0} and remote folder {1} of the provider {2} failed due to network problems.
+Cause	Network problem
+Action	1. Check network connection
+Event ID	0x824E0499
+Severity	Warning
+Category-Module	Storage
+Message	File system {0}, {1} percent capacity used.
+1st Line Message	File system {0}, {1} percent capacity used.
+Cause	File system capacity usage over threshold
+Action	1. Delete some files
+2. Expand the file system
+Event ID	0x82C6049A
+Severity	Critical
+Category-Module	Storage
+Message	File system {0}, {1} percent capacity used.
+1st Line Message	File system {0}, {1} percent capacity used.
+Cause	File system capacity usage over threshold
+Action	1. Delete some files
+2. Expand the file system
+Event ID	0x8246049B
+Severity	Warning
+Category-Module	Storage
+Message	The file system of the volume {0}, which has failed to be mounted, has been repaired.
+1st Line Message	The file system of the volume {0}, which has failed to be mounted, has been repaired.
+Cause	The file system of the volume, which has failed to be mounted, has been repaired.
+Action	Check the file in the folder “lost & found”
+Event ID	0x8246049C
+Severity	Warning
+Category-Module	Storage
+Message	Failed to repair the file system of the volume {0}, which has failed to be mounted.
+1st Line Message	Failed to repair the file system of the volume {0}, which has failed to be mounted.
+Cause	Failed to repair the file system of the volume.
+Action	Do nothing
+Event ID	0x824E049D
+Severity	Warning
+Category-Module	Application
+Message	Failed to upgrade the LDAP server service.
+1st Line Message	Failed to upgrade the LDAP server service.
+Cause	Failed to upgrade the LDAP server service.
+Action	Do nothing
+Event ID	0x824E049E
+Severity	Information
+Category-Module	Application
+Message	The LDAP server service has been upgraded.
+1st Line Message	The LDAP server service has been upgraded.
+Cause	LDAP server service has been upgraded.
+Action	Do nothing
+Event ID	0x824E049F
+Severity	Warning
+Category-Module	Application
+Message	The LDAP server service has been disabled because the folder for saving LDAP server data is not found.
+1st Line Message	The LDAP server service has been disabled because the folder for saving LDAP server data is not found.
+Cause	Working folder is not found.
+Action	Configure the settings and activate the service again.
+Event ID	0x824E04A0
+Severity	Warning
+Category-Module	Application
+Message	The LDAP server service has been disabled because the settings are incomplete or not found.
+1st Line Message	The LDAP server service has been disabled because the settings are incomplete or not found.
+Cause	The configuration of the LDAP server service is not found.
+Action	Check the settings of the LDAP server service.
+Event ID	0x824E04A1
+Severity	Warning
+Category-Module	Application
+Message	The LDAP server service has been disabled because the database was corrupted.
+1st Line Message	The LDAP server service has been disabled because the database was corrupted.
+Cause	The LDAP server database corrupted.
+Action	Reset the LDAP server
+Event ID	0x824504A2
+Severity	Warning
+Category-Module	Service
+Message	Failed to connect to the AD server because the username or password is incorrect.
+1st Line Message	Failed to connect to the AD server because the username or password is incorrect.
+Cause	The username or password is incorrect.
+Action	Check the username and passowrd and try again later.
+Event ID	0x824504A3
+Severity	Warning
+Category-Module	Service
+Message	Failed to connect to the AD server because the KDC server is not found.
+1st Line Message	Failed to connect to the AD server because the KDC server is not found.
+Cause	DNS entry error: The KDC server is not found.
+Action	Check the DNS server settings.
+Event ID	0x824504A4
+Severity	Warning
+Category-Module	Service
+Message	The AD server is unreachable.
+1st Line Message	The AD server is unreachable.
+Cause	The AD server is unreachable.
+Action	Check the AD server IP address and try again later.
+Event ID	0x824504A5
+Severity	Warning
+Category-Module	Service
+Message	Not enough privilege for the AD user {0} to join the domain.
+1st Line Message	Not enough privilege for the AD user {0} to join the domain.
+Cause	Privilege is not enough to join the domain.
+Action	Use another user to join the domain.
+Event ID	0x824504A6
+Severity	Warning
+Category-Module	Service
+Message	Failed to connect to the LDAP server because the username or password is incorrect.
+1st Line Message	Failed to connect to the LDAP server because the username or password is incorrect.
+Cause	The username or password is incorrect.
+Action	Check the username and passowrd and try again later.
+Event ID	0x824504A8
+Severity	Warning
+Category-Module	Service
+Message	The LDAP server is unreachable.
+1st Line Message	The LDAP server is unreachable.
+Cause	The LDAP server is unreachable.
+Action	Check the LDAP server IP address and try again later.
+Event ID	0x824504A9
+Severity	Warning
+Category-Module	Service
+Message	Failed to connect to the LDAP server because the base DN is incorrect.
+1st Line Message	Failed to connect to the LDAP server because the base DN is incorrect.
+Cause	The base DN of the LDAP server is incorrect.
+Action	Check the LDAP server IP address and try again later.
+Event ID	0x820E04AA
+Severity	Information
+Category-Module	Application
+Message	{0} service started successfully.
+1st Line Message	{0} service started successfully.
+Cause	SyncCloud service started successfully.
+Action	Do nothing
+Event ID	0x824E04AB
+Severity	Warning
+Category-Module	Application
+Message	Failed to start {0} service.
+1st Line Message	Failed to start {0} service.
+Cause	Failed to start SyncCloud service.
+Action	Check settings of the service and netwrok status.
+Event ID	0x820E04AC
+Severity	Information
+Category-Module	Application
+Message	{0} service stopped successfully.
+1st Line Message	{0} service stopped successfully.
+Cause	SyncCloud service stopped successfully.
+Action	do nothing
+Event ID	0x824E04AD
+Severity	Warning
+Category-Module	Application
+Message	Failed to stop {0} service.
+1st Line Message	Failed to start {0} service.
+Cause	System busy.
+Action	Try again
+Event ID	0x824E04AE
+Severity	Warning
+Category-Module	Application
+Message	Failed to fetch {1} config database from {0}. {2} service has been automatically disabled by system.
+1st Line Message	Failed to fetch {1} config database from {0}. {2} service has been automatically disabled by system.
+Cause	The folder can not be accessed. Or the database crashed.
+Action	Check the database location.
+Event ID	0x824E04AF
+Severity	Warning
+Category-Module	Application
+Message	Failed to init {1} config database {0}.
+1st Line Message	Failed to init {1} config database {0}.
+Cause	Failed to initial the SyncCloud database.
+Action	Check working folder capacity and try again.
+Event ID	0x824E04B0
+Severity	Warning
+Category-Module	Application
+Message	The {4} task, which is owned by {3}, between local folder {0} and remote folder {1} of the provider {2} failed due to network problems.
+1st Line Message	The {4} task, which is owned by {3}, between local folder {0} and remote folder {1} of the provider {2} failed due to network problems.
+Cause	Network problem
+Action	1. Check network connection
+2. Try again later
+Event ID	0x820E04B1
+Severity	Information
+Category-Module	Application
+Message	The antivirus scan job {0} has been stopped.
+1st Line Message	The antivirus scan job {0} has been stopped.
+Cause	The scan job has been stopped
+Action	Do nothing or try again later.
+Event ID	0x820E04B2
+Severity	Information
+Category-Module	Application
+Message	The antivirus scheduled scan job {0} has been completed.
+1st Line Message	The antivirus scheduled scan job {0} has been completed.
+Cause	The scheduled scan job has been completed.
+Action	Do nothing or check the log
+Event ID	0x824E04B3
+Severity	Warning
+Category-Module	Application
+Message	The NVR server crash has been detected and the system will start the recovery process.
+1st Line Message	The NVR server crash has been detected and the system will start the recovery process.
+Cause	NVR server has creashed.
+Action	do nothing
+Event ID	0x820E04B4
+Severity	Information
+Category-Module	Application
+Message	The NVR server has been recovered.
+1st Line Message	The NVR server has been recovered.
+Cause	NVR server has been recovered.
+Action	do nothing
+Event ID	0x824E04B5
+Severity	Warning
+Category-Module	Application
+Message	Failed to recover the NVR server. Please contact the technical support.
+1st Line Message	Failed to recover the NVR server. Please contact the technical support.
+Cause	Failed to recover NVR server
+Action	Contact spport
+Event ID	0x824E04B6
+Severity	Warning
+Category-Module	Application
+Message	There are too many files in the folder {0} queuing to upload to the cloud.
+1st Line Message	There are too many files in the folder {0} queuing to upload to the cloud.
+Cause	There are too many dirty data in the folder that needs to be updated to the cloud.
+Action	do nothing
+Event ID	0x824E04B7
+Severity	Warning
+Category-Module	Application
+Message	There are too many dirty data in the folder {0} that needs to be updated to the cloud.
+1st Line Message	There are too many dirty data in the folder {0} that needs to be updated to the cloud.
+Cause	There are too many dirty data in the folder that needs to be updated to the cloud.
+Action	do nothing
+Event ID	0x820F04B8
+Severity	Information
+Category-Module	Cloud gateway
+Message	The privilege of the directory {0} in cloud storage has been changed.
+1st Line Message	The privilege of the directory {0} in cloud storage has been changed.
+Cause	Applying privilege changes from requests of access control management
+Action	do nothing
+Event ID	0x82CF04B9
+Severity	Critical
+Category-Module	Cloud gateway
+Message	Prepopulate is ceased because cache size reaches 80% of the quota.
+1st Line Message	Prepopulate is ceased because cache size reaches 80% of the quota.
+Cause	Cache size reaches 80% of the quota.
+Action	1. Expand the cache size
+2. Disable prepopulate
+Event ID	0x828F04BA
+Severity	Error
+Category-Module	Cloud gateway
+Message	The time difference between local time and remote time is more than 15 minutes.
+1st Line Message	The time difference between local time and remote time is more than 15 minutes.
+Cause	Clock is too skew
+Action	Adjust the time settings. (or resync with NTP server)
+Event ID	0x820F04BB
+Severity	Information
+Category-Module	Cloud gateway
+Message	The privilege to remote folder {0} is changed from {1} to {2}.
+1st Line Message	The privilege to remote folder {0} is changed from {1} to {2}.
+Cause	The privilege to remote folder has been changed.
+Action	Do nothing
+Event ID	0x820E04BC
+Severity	Information
+Category-Module	Application
+Message	Some {0} initialization process has been skipped.
+1st Line Message	Some {0} initialization process has been skipped.
+Cause	Initialization process skipped.
+Action	Do nothing
+Event ID	0x820F04BD
+Severity	Information
+Category-Module	Cloud gateway
+Message	Some {0} task initialization process has been skipped.
+1st Line Message	Some {0} task initialization process has been skipped.
+Cause	Initialization process skipped.
+Action	Do nothing
+Event ID	0x820F04BE
+Severity	Information
+Category-Module	Cloud gateway
+Message	{0} fails to sync data due to out of space of local ({1}) or remote ({2}) folders.
+1st Line Message	{0} fails to sync data due to out of space of local ({1}) or remote ({2}) folders.
+Cause	Failed to sync data because local or remote folders are out of space.
+Action	Check the quota settings of the local and remote folders.
+Event ID	0x820E04BF
+Severity	Information
+Category-Module	Application
+Message	{0} fails to sync data due to out of space of local ({1}) or remote ({2}) folders.
+1st Line Message	{0} fails to sync data due to out of space of local ({1}) or remote ({2}) folders.
+Cause	Failed to sync data because local or remote folders are out of space.
+Action	Check the quota settings of the local and remote folders.
+Event ID	0x820604C0
+Severity	Information
+Category-Module	Storage
+Message	The usage of the volume {0} in the pool {1} has exceeded the threshold {2}.
+1st Line Message	The usage of the volume {0} in the pool {1} has exceeded the threshold {2}.
+Cause	The usage of the volume exceeds the threshold.
+Action	1. Expand the volume
+2. Delete content.
+Event ID	0x824604C1
+Severity	Warning
+Category-Module	Storage
+Message	The usage of the volume {0} in the pool {1} has exceeded the threshold {2}.
+1st Line Message	The usage of the volume {0} in the pool {1} has exceeded the threshold {2}.
+Cause	The usage of the volume exceeds the threshold.
+Action	1. Expand the volume
+2. Delete content.
+Event ID	0x828604C2
+Severity	Error
+Category-Module	Storage
+Message	The usage of the volume {0} in the pool {1} has exceeded the threshold {2}.
+1st Line Message	The usage of the volume {0} in the pool {1} has exceeded the threshold {2}.
+Cause	The usage of the volume exceeds the threshold.
+Action	1. Expand the volume
+2. Delete content.
+Event ID	0x82C604C3
+Severity	Critical
+Category-Module	Storage
+Message	The usage of the volume {0} in the pool {1} has exceeded the threshold {2}.
+1st Line Message	The usage of the volume {0} in the pool {1} has exceeded the threshold {2}.
+Cause	The usage of the volume exceeds the threshold.
+Action	1. Expand the volume
+2. Delete content.
+Event ID	0x824E04C4
+Severity	Warning
+Category-Module	Application
+Message	{0} fails to connect to cloud provider.
+1st Line Message	{0} fails to connect to cloud provider.
+Cause	SyncCloud failed to connect to cloud provider.
+Action	1. check network status
+2. Try again later
+Event ID	0x824F04C5
+Severity	Warning
+Category-Module	Cloud gateway
+Message	{0} fails to connect to cloud provider.
+1st Line Message	{0} fails to connect to cloud provider.
+Cause	Cloud storage gateway failed to connect to cloud provider.
+Action	1. check network status
+2. Try again later
+Event ID	0x828404C6
+Severity	Error
+Category-Module	Network
+Message	CHANNEL {0} Trunking configuration error detected.
+1st Line Message	CHANNEL {0} Trunking configuration error detected.
+Cause	Trunk error has been detected because switch configuration is improper. (Controller A)
+Action	1. Check switch configuration
+2. Try again
+Event ID	0x828404C7
+Severity	Error
+Category-Module	Network
+Message	CHANNEL {0} Trunking configuration error detected.
+1st Line Message	CHANNEL {0} Trunking configuration error detected.
+Cause	Trunk error has been detected because switch configuration is improper. (Controller B)
+Action	1. Check switch configuration
+2. Try again
+Event ID	0x824E04C8
+Severity	Warning
+Category-Module	Application
+Message	Docker service crashed due to unexpected errors.
+1st Line Message	Docker service crashed due to unexpected errors.
+Cause	Docker service crashed due to unexpected errors.
+Action	1. do nothing (or waiting for service auto recover)
+2. restart docker service
+Event ID	0x820E04C9
+Severity	Information
+Category-Module	Application
+Message	Docker service has resumed from crash.
+1st Line Message	Docker service has resumed from crash.
+Cause	Docker service has resumed from crash.
+Action	Do nothing
+Event ID	0x824E04CA
+Severity	Warning
+Category-Module	Application
+Message	Docker service failed to resume from crash.
+1st Line Message	Docker service failed to resume from crash.
+Cause	Docker service failed to resume from crash.
+Action	1. do nothing (or waiting for service auto recover)
+2. restart docker service
+Event ID	0x820E04CB
+Severity	Information
+Category-Module	Application
+Message	Docker has been disabled by user {0}.
+1st Line Message	Docker has been disabled by user {0}.
+Cause	Docker service has been disabled.
+Action	Do nothing
+Event ID	0x820E04CC
+Severity	Information
+Category-Module	Application
+Message	Docker has been enabled by user {0}.
+1st Line Message	Docker has been enabled by user {0}.
+Cause	Docker service has been enabled.
+Action	Do nothing
+Event ID	0x824E04CD
+Severity	Warning
+Category-Module	Cloud gateway
+Message	Cloud integrated folders stop working because the database is lost.
+1st Line Message	Cloud integrated folders stop working because the database is lost.
+Cause	The folder for saving cloud gateway database has been deleted.
+Action	Configure Cloud gateway service again.
+Event ID	0x824404CE
+Severity	Warning
+Category-Module	Network
+Message	Several connections to Channel {0} have been terminated by {1} administrator.
+1st Line Message	Several connections to Channel {0} have been terminated by {1} administrator.
+Cause	Connnection(s) have been terminated by admin
+Action	do nothing
+Event ID	0x820504CF
+Severity	Information
+Category-Module	Service
+Message	User Log for {0} has been enabled.
+1st Line Message	User Log for {0} has been enabled.
+Cause	Enable data access log for specific protocol.
+Action	do nothing
+Event ID	0x820504D0
+Severity	Information
+Category-Module	Service
+Message	User Log for {0} has been disabled.
+1st Line Message	User Log for {0} has been disabled.
+Cause	Disable data access log for specific protocol.
+Action	do nothing
+Event ID	0x820504D1
+Severity	Information
+Category-Module	Service
+Message	Failed to write log for {0} due to storage errors or short of spaces.
+1st Line Message	Failed to write log for {0} due to storage errors or short of spaces.
+Cause	The space is not enough to save log data.
+Action	1. expand volume/ folder quota
+2. Change folder for database
+Event ID	0x820504D2
+Severity	Information
+Category-Module	Service
+Message	Failed to write log for {0} because folder [{1}] is missed.
+1st Line Message	Failed to write log for {0} because folder [{1}] is missed.
+Cause	Folder missing
+Action	Change folder for database.
+Event ID	0x820504D3
+Severity	Information
+Category-Module	Service
+Message	The database for file transfer audit log has been crashed.
+1st Line Message	The database for file transfer audit log has been crashed.
+Cause	The database for file transfer audit log has been crashed because of incorrect operation for database
+Action	delete crashed database
+Event ID	0x820504D4
+Severity	Information
+Category-Module	Service
+Message	Data access logs are not available because its database crashes or disappears.
+1st Line Message	Data access logs are not available because its database crashes or disappears.
+Cause	The database crash and service stop because of deleting folder or volume
+Action	reset the service of data access log
+Event ID	0x824904D5
+Severity	Warning
+Category-Module	Account - User
+Message	Unable to import the user list. The file must be encoded in UTF-8.
+1st Line Message	Unable to import the user list. The file must be encoded in UTF-8.
+Cause	The data file is not encoded in UTF-8.
+Action	Open data file and save the file in UTF-8 format again.
+Event ID	0x820904D6
+Severity	Information
+Category-Module	Account - User
+Message	The user list is successfully imported to the system.
+1st Line Message	The user list is successfully imported to the system.
+Cause	Import user’s success.
+Action	Do nothing
+Event ID	0x824904D7
+Severity	Warning
+Category-Module	Account - User
+Message	The user list cannot contain more than 1,000 user accounts.
+1st Line Message	The user list cannot contain more than 1,000 user accounts.
+Cause	The number of user accounts is more than 1000.
+Action	Remove some user data.
+Event ID	0x824904D8
+Severity	Warning
+Category-Module	Account - User
+Message	Unable to import the user list. The system detects an error in line {0}.
+1st Line Message	Unable to import the user list. The system detects an error in line {0}.
+Cause	Data format incorrect.
+Action	Check the data of each column in specific line.
+Event ID	0x824904D9
+Severity	Warning
+Category-Module	Account - User
+Message	The system failed to create a user account for the username: {0}.
+1st Line Message	The system failed to create a user account for the username: {0}.
+Cause	Failed to create user.
+Action	Create the user from GUI again.
+Event ID	0x824904DA
+Severity	Warning
+Category-Module	Account - User
+Message	The system failed to create a home directory for the user account: {0}.
+1st Line Message	The system failed to create a home directory for the user account: {0}.
+Cause	Failed to create the user's home directory.
+Action	Configure the user from GUI.
+Event ID	0x824904DB
+Severity	Warning
+Category-Module	Account - User
+Message	The home directory of the user account {0} cannot be accessed via file sharing protocols (FTP, SFTP, and CIFS/SMB).
+1st Line Message	The home directory of the user account {0} cannot be accessed via file sharing protocols (FTP, SFTP, and CIFS/SMB).
+Cause	Failed to share the user's home directory via CIFS, FTP or SFTP.
+Action	Configure the file sharing settings from GUI.
+Event ID	0x824904DC
+Severity	Warning
+Category-Module	Account - User
+Message	The user account {0} has some minor settings not properly configured.
+1st Line Message	The user account {0} has some minor settings not properly configured.
+Cause	Some user's attributes are not configured properly.
+Action	Check the user's attributes from Edit user
+Event ID	0x824B04DD
+Severity	Warning
+Category-Module	RR
+Message	Unable to run the scheduled task: {0}. The target folder has new permission settings that require an authorized access.
+1st Line Message	Unable to run the scheduled task: {0}. The target folder has new permission settings that require an authorized access.
+Cause	Target folder acl has been replaced by source folder
+Action	1. Cease replicating the ACL of source folder to target.
+2. Change the access permission of the user who has been configured in RR task.
+Event ID	0x820604DE
+Severity	Information
+Category-Module	Storage
+Message	Volume {0} starts defragmenting.
+1st Line Message	Volume {0} starts defragmenting.
+Cause	Manual launch volume defrag
+Action	Do nothing
+Event ID	0x820604DF
+Severity	Information
+Category-Module	Storage
+Message	Volume {0} stops defragmenting because the task is ended manually.
+1st Line Message	Volume {0} stops defragmenting because the task is ended manually.
+Cause	Manual stop volume defrag
+Action	Do nothing
+Event ID	0x824604E0
+Severity	Warning
+Category-Module	Storage
+Message	Volume {0} skips defragmenting large files because it lacks continuous free space.
+1st Line Message	Volume {0} skips defragmenting large files because it lacks continuous free space.
+Cause	Volume skips defragmenting large files because it lacks continuous free space.
+Action	1. Delete unnecessary files
+2. Expand volume size
+3. Try again later
+Event ID	0x820604E1
+Severity	Information
+Category-Module	Storage
+Message	Volume {0} stops defragmenting because the time limit is reached.
+1st Line Message	Volume {0} stops defragmenting because the time limit is reached.
+Cause	Volume stops defragmenting because the time limit is reached.
+Action	Do nothing
+Event ID	0x820604E2
+Severity	Information
+Category-Module	Storage
+Message	Defragmenting volume {0} is complete.
+1st Line Message	Defragmenting volume {0} is complete.
+Cause	Defragmenting volume is complete.
+Action	Do nothing
+Event ID	0x824604E3
+Severity	Warning
+Category-Module	Storage
+Message	Unable to run the scheduled task: {0}. The volumes to defragment are not mounted.
+1st Line Message	Unable to run the scheduled task: {0}. The volumes to defragment are not mounted.
+Cause	Unable to run the scheduled task. The volumes to defragment are not mounted.
+Action	1. Check thr volume status
+2. Mount the volume manually
+Event ID	0x824604E4
+Severity	Warning
+Category-Module	Storage
+Message	Unable to run the scheduled task: {0}. The system has too many volumes to defragment.
+1st Line Message	Unable to run the scheduled task: {0}. The system has too many volumes to defragment.
+Cause	Unable to run the scheduled task.  The system has too many volumes to defragment.
+Action	1. Dothing
+2, Try again later.
+Event ID	0x82C204E5
+Severity	Critical
+Category-Module	System
+Message	The process {0} is terminated due to lack of system memory.
+1st Line Message	The process {0} is terminated due to lack of system memory.
+Cause	System memory is not enough
+Action	1. Restart the system
+2. Contact support for expanding memory
+Event ID	0x824504E6
+Severity	Warning
+Category-Module	Service
+Message	Object storage protocol disabled for the folder {0}. Other data transfer protocols are enabled for the folder.
+1st Line Message	Object storage protocol disabled for the folder {0}. Other data transfer protocols are enabled for the folder.
+Cause	Service OSS conflict with other service(s)
+Action	1. Check the service configuration
+2.do nothing
+Event ID	0x824F04E7
+Severity	Warning
+Category-Module	Cloud gateway
+Message	Authorization code of the connection {0} has expired.
+1st Line Message	Authorization code of the connection {0} has expired.
+Cause	This event is mainly when the token of the cloud task fails
+Action	The user can enter a valid token through the UI to replace the expired token and then restart the task. There are oauth cloud and non-oauth cloud
+oauth cloud: The Google Cloud method is the UI redirect to Google's oauth login page, and obtain a new token after login and authentication.
+Non-oauth cloud: The user must connect to the background of the cloud to confirm that the key can be used normally and enter it into the UI.
+Event ID	0x824E04E8
+Severity	Warning
+Category-Module	Application
+Message	The project server crash has been detected and the system will start the recovery process.
+1st Line Message	The project server crash has been detected and the system will start the recovery process.
+Cause	DB server has crashed.
+Action	do nothing
+Event ID	0x820E04E9
+Severity	Information
+Category-Module	Application
+Message	The project server has been recovered.
+1st Line Message	The project server has been recovered.
+Cause	DB server has been recovered.
+Action	do nothing
+Event ID	0x824E04EA
+Severity	Warning
+Category-Module	Application
+Message	Failed to recover the project server. Please contact the technical support.
+1st Line Message	Failed to recover the project server. Please contact the technical support.
+Cause	Failed to recover DB server
+Action	Contact spport
+Event ID	0x820E04EB
+Severity	Information
+Category-Module	Application
+Message	The project server is enabled.
+1st Line Message	The project server is enabled.
+Cause	DB server has been enabled
+Action	do nothing
+Event ID	0x820E04EC
+Severity	Information
+Category-Module	Application
+Message	The project server is disabled.
+1st Line Message	The project server is disabled.
+Cause	DB server has been disabled
+Action	do nothing
+Event ID	0x820E04ED
+Severity	Information
+Category-Module	Application
+Message	The project server's data has been backed up to the file {0}.
+1st Line Message	The project server's data has been backed up to the file {0}.
+Cause	DB Backup
+Action	do nothing
+Event ID	0x820E04EE
+Severity	Information
+Category-Module	Application
+Message	The project server's data has been restored from the file {0}.
+1st Line Message	The project server's data has been restored from the file {0}.
+Cause	DB restored
+Action	do nothing
+Event ID	0x820E04EF
+Severity	Warning
+Category-Module	Application
+Message	Failed to restore the project server's data from the file {0}.
+1st Line Message	Failed to restore the project server's data from the file {0}.
+Cause	Failed to restore the DB
+Action	try again later
+
